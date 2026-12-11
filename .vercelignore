@@ -1,0 +1,8 @@
+# Só a página e as imagens webp vão para a Vercel
+mockups/png/
+carrossel/png/
+oferta.md
+pixel.txt
+head.txt
+.gitignore
+.vercelignore

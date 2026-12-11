@@ -1,0 +1,13 @@
+# Backups em PNG: não sobem (a página usa só as pastas webp)
+mockups/png/
+carrossel/png/
+
+# Documentos internos (repositório público)
+oferta.md
+pixel.txt
+
+# Ferramentas locais
+.claude/
+.vercel/
+Thumbs.db
+desktop.ini
