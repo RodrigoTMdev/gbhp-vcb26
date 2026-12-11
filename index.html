@@ -4,35 +4,33 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Guia de Bolso H. pylori 2026 · Conduta ambulatorial pelo V Consenso Brasileiro</title>
-<meta name="description" content="Guia em PDF para médicos: testar, tratar, confirmar a cura e resgatar a falha no H. pylori, em fluxos e tabelas baseados no V Consenso Brasileiro. Com 4 bônus. R$ 19,90, pagamento único.">
+<meta name="description" content="Decida a conduta do H. pylori em minutos, com um guia de bolso no celular. Conduta ambulatorial do V Consenso Brasileiro em fluxos e tabelas, para médicos. Com 4 bônus. R$ 19,90.">
 <meta name="theme-color" content="#8C2F39">
 <meta name="robots" content="index,follow">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Guia de Bolso H. pylori 2026">
-<meta property="og:description" content="Conduta ambulatorial atualizada pelo V Consenso Brasileiro, pronta para consultar no celular.">
+<meta property="og:description" content="Decida a conduta do H. pylori em minutos, com um guia de bolso no celular.">
 <meta property="og:image" content="mockups/webp/principal.webp">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600&family=Source+Sans+3:wght@400;600;700&display=swap">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
 <link rel="preload" as="image" href="mockups/webp/principal.webp" fetchpriority="high">
 
 <style>
 :root{
   /* Paleta Vinho Clínico */
   --creme:#FBF7F3; --texto:#2A1F1D; --vinho:#8C2F39; --mostarda:#D9A441; --apoio:#E8DCD2;
-  /* tons derivados da paleta (sombras/variações) */
+  /* variações da paleta */
   --vinho-esc:#6E232C; --vinho-prof:#4E1820; --texto-2:#5A4744; --texto-3:#806A66;
   --linha:#DCCDC1; --linha-2:#C9B6A8; --branco:#FFFDFB;
-
   --font-display:'Fraunces', Georgia, 'Times New Roman', serif;
   --font-body:'Source Sans 3', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-
   --container:1120px; --radius:8px; --pad-x:22px;
 }
 *,*::before,*::after{box-sizing:border-box}
 html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
-body{margin:0;background:var(--creme);color:var(--texto);font-family:var(--font-body);font-size:17px;line-height:1.62;-webkit-font-smoothing:antialiased;overflow-x:hidden}
+body{margin:0;background:var(--creme);color:var(--texto);font-family:var(--font-body);font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased;overflow-x:hidden}
 @media (min-width:900px){body{font-size:18px}}
 img,svg{max-width:100%;display:block}
 h1,h2,h3,h4,p{margin:0}
@@ -40,40 +38,38 @@ a{color:inherit;text-decoration:none}
 button{font:inherit}
 ::selection{background:rgba(217,164,65,.35)}
 .container{width:100%;max-width:var(--container);margin-inline:auto;padding-inline:var(--pad-x)}
-.only-desk{display:none}
-@media (min-width:980px){.only-desk{display:inline}}
-.ital{font-style:italic}
 
-/* ---------- tipografia ---------- */
-.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:12.5px;font-weight:700;letter-spacing:.16em;text-transform:uppercase;color:var(--vinho)}
-.h2{font-family:var(--font-display);font-size:clamp(27px,6vw,42px);font-weight:700;line-height:1.18;letter-spacing:-.015em;color:var(--texto);text-wrap:balance}
-.h2 em{font-style:normal;color:var(--vinho)}
-.section-head{text-align:center;max-width:680px;margin:0 auto clamp(34px,6vw,54px)}
-.section-head .eyebrow{margin-bottom:14px}
-.section-sub{font-size:clamp(16px,3.7vw,18px);line-height:1.6;color:var(--texto-2);margin:16px auto 0;max-width:60ch}
+/* ---------- títulos ---------- */
+.h2{font-family:var(--font-display);font-size:clamp(27px,6.2vw,42px);font-weight:700;line-height:1.18;letter-spacing:-.015em;color:var(--texto);text-wrap:balance}
+.h2 em{font-style:italic;color:var(--vinho)}
+.on-dark .h2{color:var(--creme)}
+.on-dark .h2 em{color:var(--mostarda)}
+.section-head{text-align:center;max-width:700px;margin:0 auto clamp(30px,6vw,50px)}
+.section-sub{font-size:clamp(16px,3.8vw,18px);line-height:1.55;color:var(--texto-2);margin:14px auto 0;max-width:52ch}
+.on-dark .section-sub{color:rgba(251,247,243,.82)}
 
 /* ---------- botões ---------- */
-.btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:60px;padding:16px 24px;
+.btn{display:flex;align-items:center;justify-content:center;gap:12px;width:100%;min-height:60px;padding:16px 22px;
   background:linear-gradient(176deg,var(--vinho) 0%,var(--vinho-esc) 100%);color:var(--creme);
-  font-family:var(--font-body);font-size:clamp(15px,3.9vw,17px);font-weight:700;letter-spacing:.03em;text-align:center;
+  font-family:var(--font-body);font-size:clamp(15px,4vw,17px);font-weight:700;letter-spacing:.03em;text-align:center;white-space:nowrap;
   border:0;border-radius:var(--radius);cursor:pointer;line-height:1.15;
   box-shadow:inset 0 1px 0 rgba(255,255,255,.14),inset 0 -1px 0 rgba(0,0,0,.25),0 14px 30px -16px rgba(110,35,44,.9);
-  transition:transform .18s,box-shadow .2s,background .2s}
+  transition:transform .18s,background .2s}
 .btn:hover{transform:translateY(-1px);background:linear-gradient(176deg,#9B3540 0%,var(--vinho) 100%)}
-.btn:active{transform:translateY(0)}
+.btn:active{transform:none}
 .btn:focus-visible{outline:3px solid var(--mostarda);outline-offset:3px}
 .btn svg{flex:0 0 auto;width:18px;height:18px;stroke:currentColor;stroke-width:2.3;fill:none;stroke-linecap:round;stroke-linejoin:round;transition:transform .18s}
 .btn:hover svg{transform:translateX(3px)}
 .btn--gold{background:linear-gradient(176deg,#E4B455 0%,var(--mostarda) 100%);color:var(--texto);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 0 rgba(0,0,0,.15),0 14px 30px -16px rgba(0,0,0,.7)}
 .btn--gold:hover{background:linear-gradient(176deg,#EBC06A 0%,#DDAA4B 100%)}
+@media (max-width:359px){.btn{font-size:14px;letter-spacing:0;padding-inline:14px}}
 @media (min-width:620px){.btn{width:auto;min-height:64px;padding:18px 44px}}
-
-.trust{display:flex;flex-wrap:wrap;align-items:center;justify-content:center;gap:10px 24px;margin-top:18px}
-.trust-item{display:inline-flex;align-items:center;gap:7px;font-size:14px;line-height:1.3;color:var(--texto-3);white-space:nowrap}
-.trust-item svg{width:16px;height:16px;stroke:var(--vinho);stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.on-dark .trust-item{color:rgba(251,247,243,.78)}
-.on-dark .trust-item svg{stroke:var(--mostarda)}
-.section-action{display:flex;flex-direction:column;align-items:center;margin-top:clamp(38px,7vw,58px)}
+.micro{display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;margin-top:16px;font-size:14px;line-height:1.3;color:var(--texto-3)}
+.micro span{display:inline-flex;align-items:center;gap:7px;white-space:nowrap}
+.micro svg{width:16px;height:16px;stroke:var(--vinho);stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.on-dark .micro{color:rgba(251,247,243,.78)}
+.on-dark .micro svg{stroke:var(--mostarda)}
+.action{display:flex;flex-direction:column;align-items:center;margin-top:clamp(36px,7vw,54px)}
 
 /* ---------- seções ---------- */
 .section{position:relative;padding-block:clamp(60px,9vw,100px);overflow:hidden;isolation:isolate}
@@ -82,144 +78,118 @@ button{font:inherit}
 .bg-apoio{background:linear-gradient(180deg,#EDE3DA 0%,var(--apoio) 100%)}
 .bg-escuro{background:linear-gradient(180deg,#2F2321 0%,var(--texto) 100%);color:var(--creme)}
 .bg-vinho{background:radial-gradient(70% 50% at 50% 0%,rgba(217,164,65,.16) 0%,rgba(217,164,65,0) 65%),linear-gradient(180deg,var(--vinho) 0%,var(--vinho-esc) 60%,var(--vinho-prof) 100%);color:var(--creme)}
-.on-dark .h2{color:var(--creme)}
-.on-dark .h2 em{color:var(--mostarda)}
-.on-dark .eyebrow{color:var(--mostarda)}
-.on-dark .section-sub{color:rgba(251,247,243,.82)}
+.chk{flex:0 0 auto;width:24px;height:24px;display:grid;place-items:center;border-radius:50%;background:var(--vinho)}
+.chk svg{width:14px;height:14px;stroke:var(--creme);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.chk--gold{background:var(--mostarda)}
+.chk--gold svg{stroke:var(--texto)}
 
-/* ---------- 01 HERO ---------- */
+/* ---------- 01 TOPO ---------- */
 .hero{position:relative;isolation:isolate;overflow:hidden;color:var(--creme);
   background:radial-gradient(74% 50% at 50% -8%,rgba(217,164,65,.2) 0%,rgba(217,164,65,0) 62%),linear-gradient(181deg,var(--vinho) 0%,var(--vinho-esc) 55%,var(--vinho-prof) 100%);
-  padding-block:clamp(30px,6vw,72px) clamp(60px,11vw,104px)}
+  padding-block:clamp(30px,6vw,72px) clamp(56px,10vw,100px)}
 .hero-bg{position:absolute;inset:0;z-index:0;pointer-events:none}
 .hero-bg::before{content:"";position:absolute;inset:0;background-image:linear-gradient(rgba(217,164,65,.12) 1px,transparent 1px),linear-gradient(90deg,rgba(217,164,65,.12) 1px,transparent 1px);background-size:56px 56px;
   -webkit-mask-image:radial-gradient(70% 60% at 50% 34%,#000 0%,rgba(0,0,0,.45) 45%,transparent 78%);mask-image:radial-gradient(70% 60% at 50% 34%,#000 0%,rgba(0,0,0,.45) 45%,transparent 78%)}
 .hero-inner{position:relative;z-index:2}
 .hero-grid{text-align:center}
 .hero-col{display:flex;flex-direction:column}
-.niche{align-self:center;display:inline-flex;align-items:center;gap:8px;padding:7px 14px;margin-bottom:20px;border-radius:999px;background:var(--mostarda);color:var(--texto);font-size:12.5px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;line-height:1.25}
-.niche svg{width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:0 0 auto}
-.h1{font-family:var(--font-display);font-weight:700;font-size:clamp(36px,9.6vw,64px);line-height:1.04;letter-spacing:-.02em;color:var(--creme)}
-.h1 i{font-style:italic;font-weight:600}
-.h1 .yr{color:var(--mostarda)}
-.filete{width:72px;height:3px;border-radius:2px;background:var(--mostarda);margin:18px auto 16px}
-.hero-sub{font-family:var(--font-display);font-weight:500;font-size:clamp(18px,4.6vw,23px);line-height:1.32;color:var(--creme);max-width:32ch;margin-inline:auto}
-.lead{font-size:clamp(16px,4vw,18.5px);line-height:1.6;color:rgba(251,247,243,.84);max-width:58ch;margin:18px auto 0}
-.lead b{color:var(--creme);font-weight:600}
-.mockup{position:relative;width:100%;margin-inline:auto}
-.mockup img{position:relative;z-index:2;width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:var(--radius)}
-.hero-mockup{max-width:360px;margin-block:24px 6px}
+.niche{align-self:center;display:inline-flex;align-items:center;gap:8px;padding:7px 14px;margin-bottom:18px;border-radius:999px;background:rgba(42,31,29,.35);border:1px solid rgba(217,164,65,.55);color:var(--mostarda);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;line-height:1.25}
+.h1{font-family:var(--font-display);font-weight:700;font-size:clamp(31px,8.2vw,54px);line-height:1.1;letter-spacing:-.02em;color:var(--creme);text-wrap:balance}
+.h1 em{font-style:italic;color:var(--mostarda)}
+.filete{width:72px;height:3px;border-radius:2px;background:var(--mostarda);margin:20px auto 16px}
+.hero-sub{font-size:clamp(16.5px,4.2vw,19.5px);line-height:1.5;color:rgba(251,247,243,.9);max-width:44ch;margin-inline:auto}
+.hero-sub b{color:var(--creme);font-weight:700}
+.mockup img{width:100%;height:auto;aspect-ratio:1/1;object-fit:contain;border-radius:var(--radius)}
+.hero-mockup{max-width:370px;width:100%;margin:24px auto 4px}
 .hero-mockup img{box-shadow:0 30px 60px -34px rgba(0,0,0,.8)}
-.hero-checks{list-style:none;padding:0;margin:22px auto 28px;max-width:58ch;display:flex;flex-direction:column;gap:12px;text-align:left}
-.hero-checks li{display:flex;gap:11px;align-items:flex-start;font-size:clamp(15.5px,3.8vw,17px);line-height:1.48;color:rgba(251,247,243,.9)}
-.hero-checks li b{color:var(--creme);font-weight:600}
-.hero-checks svg{flex:0 0 auto;width:20px;height:20px;margin-top:1px;stroke:var(--mostarda);stroke-width:2.6;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.hero-action{display:flex;flex-direction:column;align-items:center}
-.hero-mockup-desk{display:none;max-width:440px;margin:0}
+.hero .action{margin-top:24px}
+.hero-mockup-desk{display:none}
 @media (min-width:980px){
   .hero-grid{display:grid;grid-template-columns:minmax(0,1fr) 440px;gap:56px;align-items:center;text-align:left}
   .niche{align-self:flex-start}
   .filete{margin-left:0}
-  .hero-sub,.lead{margin-left:0}
-  .hero-checks{margin-left:0}
-  .hero-action{align-items:stretch;max-width:520px}
-  .hero-action .btn{width:100%}
-  .hero-mockup-desk{display:block}
+  .hero-sub{margin-left:0}
+  .hero .action{align-items:stretch;max-width:520px}
+  .hero .action .btn{width:100%}
   .hero-col .hero-mockup{display:none}
+  .hero-mockup-desk{display:block;max-width:440px}
 }
 
-/* ---------- 02 PARA QUEM ---------- */
-.ideal-grid{display:grid;grid-template-columns:1fr;gap:16px;max-width:1080px;margin:0 auto}
-@media (min-width:680px){.ideal-grid{grid-template-columns:repeat(2,1fr);gap:18px}.ideal-grid>:last-child{grid-column:1/-1;max-width:calc(50% - 9px);justify-self:center;width:100%}}
-@media (min-width:1000px){.ideal-grid{grid-template-columns:repeat(6,1fr);gap:20px}.ideal-grid>*{grid-column:span 2}.ideal-grid>:nth-child(4){grid-column:2/span 2}.ideal-grid>:nth-child(5){grid-column:4/span 2;max-width:none}}
-.ideal-card{position:relative;display:flex;flex-direction:column;align-items:center;text-align:center;padding:32px 24px 30px;border:1px solid var(--linha);border-radius:calc(var(--radius) + 4px);
-  background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,0) 60%),var(--branco);box-shadow:0 1px 2px rgba(42,31,29,.05),0 14px 30px -22px rgba(42,31,29,.5);transition:transform .3s,box-shadow .3s,border-color .3s}
-.ideal-card::before{content:"";position:absolute;top:0;left:18%;right:18%;height:3px;border-radius:0 0 3px 3px;background:var(--mostarda)}
-.ideal-card:hover{transform:translateY(-4px);border-color:rgba(140,47,57,.35)}
-.ideal-num{width:50px;height:50px;display:grid;place-items:center;margin-bottom:18px;border-radius:50%;background:var(--vinho);color:var(--creme);font-family:var(--font-display);font-size:20px;font-weight:700;box-shadow:0 0 0 6px rgba(140,47,57,.1)}
-.ideal-card h3{font-family:var(--font-display);font-size:clamp(19px,4.6vw,21px);font-weight:700;line-height:1.26;color:var(--texto);max-width:24ch;text-wrap:balance}
-.ideal-card h3::after{content:"";display:block;width:32px;height:2px;margin:14px auto;background:var(--mostarda)}
-.ideal-card p{font-size:16px;line-height:1.58;color:var(--texto-2);max-width:36ch}
-.not-for{max-width:680px;margin:28px auto 0;padding:16px 20px;border:1px dashed var(--linha-2);border-radius:var(--radius);text-align:center;font-size:15.5px;color:var(--texto-2)}
-.not-for b{color:var(--vinho)}
-
-/* ---------- 03 POR DENTRO (carrossel) ---------- */
+/* ---------- 02 VEJA POR DENTRO ---------- */
 .marquee{position:relative;z-index:2;padding-block:8px;
   -webkit-mask-image:linear-gradient(to right,transparent 0,#000 6%,#000 94%,transparent 100%);mask-image:linear-gradient(to right,transparent 0,#000 6%,#000 94%,transparent 100%)}
 .marquee-viewport{overflow-x:auto;overflow-y:hidden;scrollbar-width:none;cursor:grab;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
 .marquee-viewport::-webkit-scrollbar{display:none}
 .marquee-viewport.is-dragging{cursor:grabbing}
 .marquee-track{display:flex;gap:clamp(14px,2.4vw,24px);width:max-content;padding-inline:clamp(14px,2.4vw,24px)}
-.slide{position:relative;flex:0 0 auto;width:clamp(240px,72vw,340px);padding:0;border:1px solid rgba(217,164,65,.28);border-radius:var(--radius);overflow:hidden;background:var(--apoio);cursor:zoom-in;
-  box-shadow:0 18px 40px -28px rgba(0,0,0,.9);transition:transform .3s,border-color .3s}
+.slide{position:relative;flex:0 0 auto;width:clamp(240px,72vw,340px);padding:0;border:1px solid rgba(217,164,65,.28);border-radius:var(--radius);overflow:hidden;background:var(--apoio);cursor:zoom-in;box-shadow:0 18px 40px -28px rgba(0,0,0,.9);transition:transform .3s,border-color .3s}
 .slide:hover{transform:translateY(-3px);border-color:rgba(217,164,65,.7)}
 .slide:focus-visible{outline:3px solid var(--mostarda);outline-offset:3px}
 .slide img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;-webkit-user-drag:none;user-select:none;pointer-events:none}
 .slide-tag{position:absolute;left:12px;top:12px;z-index:2;padding:5px 10px;border-radius:999px;background:rgba(42,31,29,.78);color:var(--mostarda);font-size:12px;font-weight:700;letter-spacing:.12em}
-.marquee-hint{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:22px;font-size:12.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:rgba(251,247,243,.7)}
-.marquee-hint svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.lightbox{position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:clamp(14px,3vw,44px);background:rgba(42,31,29,.94);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
-.lightbox.is-open{display:grid;animation:lb-in .22s ease both}
-@keyframes lb-in{from{opacity:0}to{opacity:1}}
-.lightbox img{max-width:min(900px,94vw);max-height:88vh;width:auto;height:auto;border-radius:var(--radius);border:1px solid rgba(217,164,65,.35)}
-.lightbox-close{position:absolute;top:14px;right:14px;width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(217,164,65,.5);border-radius:var(--radius);background:rgba(42,31,29,.85);color:var(--creme);cursor:pointer}
-.lightbox-close svg{width:20px;height:20px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
-.lb-nav{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(217,164,65,.5);border-radius:50%;background:rgba(42,31,29,.85);color:var(--creme);cursor:pointer}
-.lb-nav svg{width:20px;height:20px;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.lb-prev{left:10px}.lb-next{right:10px}
+.hint{display:flex;align-items:center;justify-content:center;gap:9px;margin-top:20px;font-size:12.5px;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:rgba(251,247,243,.7)}
+.hint svg{width:16px;height:16px;stroke:currentColor;stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
 
-/* ---------- 04 TUDO QUE VOCÊ RECEBE ---------- */
-.recv-panel{position:relative;max-width:1060px;margin:0 auto;padding:clamp(26px,5.6vw,56px) clamp(20px,5vw,56px);border:1px solid var(--linha);border-radius:calc(var(--radius) + 8px);
-  background:linear-gradient(180deg,#fff 0%,rgba(255,255,255,0) 46%),var(--branco);box-shadow:0 1px 2px rgba(42,31,29,.05),0 30px 60px -36px rgba(42,31,29,.55);
-  display:grid;grid-template-columns:1fr;gap:clamp(22px,4.6vw,30px)}
-.recv-panel::before{content:"";position:absolute;top:0;left:12%;right:12%;height:3px;border-radius:0 0 3px 3px;background:var(--vinho)}
-.recv-top{text-align:center;padding-bottom:clamp(22px,5vw,32px);border-bottom:1px solid var(--linha)}
-.recv-title{font-family:var(--font-display);font-size:clamp(21px,5vw,28px);font-weight:700;line-height:1.26;color:var(--texto);max-width:30ch;margin:0 auto;text-wrap:balance}
-.recv-title em{font-style:normal;color:var(--vinho)}
-.recv-intro{margin:14px auto 0;max-width:62ch;font-size:clamp(16px,3.9vw,17.5px);line-height:1.64;color:var(--texto-2)}
-.recv-intro b{color:var(--texto);font-weight:600}
-.recv-mockup{max-width:min(330px,80vw)}
-.recv-desc h4{font-family:var(--font-display);font-size:clamp(20px,4.6vw,24px);font-weight:700;color:var(--vinho);line-height:1.25;margin-bottom:10px}
-.recv-desc p{font-size:16.5px;line-height:1.62;color:var(--texto-2)}
-.recv-desc p+p{margin-top:10px}
-.stats{display:grid;grid-template-columns:repeat(2,1fr);gap:12px;margin-top:22px}
-.stat{padding:14px 12px;border-radius:var(--radius);background:var(--apoio);text-align:center}
-.stat b{display:block;font-family:var(--font-display);font-size:clamp(26px,6.4vw,32px);font-weight:700;line-height:1;color:var(--vinho)}
-.stat span{display:block;margin-top:6px;font-size:14px;line-height:1.3;color:var(--texto-2)}
-@media (min-width:880px){
-  .recv-panel{grid-template-columns:minmax(0,340px) minmax(0,1fr);align-items:center;column-gap:clamp(40px,5vw,64px)}
-  .recv-top,.recv-full{grid-column:1/-1}
-  .recv-mockup{max-width:none}
-  .stats{grid-template-columns:repeat(4,1fr)}
-}
-.split{display:flex;align-items:center;gap:14px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--vinho)}
-.split::after{content:"";flex:1;height:1px;background:linear-gradient(to right,rgba(140,47,57,.45),rgba(140,47,57,0))}
-.etapas{display:grid;grid-template-columns:1fr;gap:12px;margin-top:18px}
-@media (min-width:760px){.etapas{grid-template-columns:repeat(2,1fr);gap:14px}}
-.etapa{display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;padding:16px 18px;border:1px solid var(--linha);border-radius:var(--radius);background:var(--creme)}
-.etapa-n{width:34px;height:34px;display:grid;place-items:center;border-radius:50%;background:var(--vinho);color:var(--creme);font-weight:700;font-size:15px}
-.etapa h5{margin:0 0 3px;font-family:var(--font-display);font-size:19px;font-weight:700;color:var(--vinho)}
-.etapa p{font-size:15.5px;line-height:1.5;color:var(--texto-2)}
-.anatomy{list-style:none;padding:0;margin:14px 0 0;display:grid;grid-template-columns:1fr}
-@media (min-width:760px){.anatomy{grid-template-columns:repeat(2,1fr);column-gap:40px}}
-.anatomy li{display:grid;grid-template-columns:auto 1fr;gap:12px;padding-block:14px;border-bottom:1px solid var(--linha);font-size:16px;line-height:1.5;color:var(--texto)}
-.anatomy li span{color:var(--texto-2)}
-.anatomy li b{font-weight:600}
-.chk{width:24px;height:24px;margin-top:1px;display:grid;place-items:center;border-radius:50%;background:var(--vinho)}
-.chk svg{width:14px;height:14px;stroke:var(--creme);stroke-width:3;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.pill-demo{display:inline-block;padding:1px 9px;border-radius:999px;background:var(--mostarda);color:var(--texto);font-size:13px;font-weight:700;letter-spacing:.04em}
-.box-demo{display:inline-block;padding:1px 9px;border-radius:4px;background:var(--vinho);color:var(--creme);font-size:13px;font-weight:700}
-.quick{margin-top:4px;padding:clamp(20px,4.4vw,30px);border-radius:calc(var(--radius) + 2px);background:var(--apoio);border-left:4px solid var(--mostarda)}
-.quick h4{font-family:var(--font-display);font-size:clamp(19px,4.6vw,23px);font-weight:700;line-height:1.25;color:var(--texto)}
-.quick h4 em{font-style:normal;color:var(--vinho)}
-.quick > p{margin-top:8px;font-size:16px;color:var(--texto-2)}
-.quick ol{list-style:none;counter-reset:q;padding:0;margin:16px 0 0;display:flex;flex-direction:column;gap:12px}
-.quick li{counter-increment:q;display:grid;grid-template-columns:auto 1fr;gap:12px;font-size:16px;line-height:1.5}
-.quick li::before{content:counter(q);width:28px;height:28px;display:grid;place-items:center;border-radius:50%;background:var(--mostarda);color:var(--texto);font-weight:700;font-size:14px}
-.recv-note{font-size:15px;color:var(--texto-3);text-align:center}
+/* ---------- 03 COMO É CADA ETAPA ---------- */
+.example{max-width:560px;margin:0 auto}
+.example-btn{display:block;width:100%;padding:0;border:1px solid var(--linha);border-radius:calc(var(--radius) + 4px);overflow:hidden;background:var(--apoio);cursor:zoom-in;box-shadow:0 30px 60px -36px rgba(42,31,29,.6);position:relative}
+.example-btn img{width:100%;height:auto;aspect-ratio:4/5;object-fit:cover}
+.example-btn .zoom{position:absolute;right:12px;bottom:12px;display:inline-flex;align-items:center;gap:6px;padding:7px 12px;border-radius:999px;background:rgba(42,31,29,.82);color:var(--creme);font-size:13px;font-weight:700}
+.example-btn .zoom svg{width:15px;height:15px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+.example-cap{margin-top:12px;text-align:center;font-size:14px;color:var(--texto-3)}
+.feat-grid{display:grid;grid-template-columns:1fr;gap:14px;max-width:1000px;margin:clamp(30px,5vw,44px) auto 0}
+@media (min-width:680px){.feat-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media (min-width:1000px){.feat-grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+.feat{position:relative;display:grid;grid-template-columns:auto 1fr;gap:14px;align-items:start;padding:20px 20px 22px;border:1px solid var(--linha);border-radius:calc(var(--radius) + 2px);background:var(--branco);box-shadow:0 14px 30px -24px rgba(42,31,29,.5)}
+.feat::before{content:"";position:absolute;top:-1px;left:18px;width:36px;height:3px;border-radius:0 0 3px 3px;background:var(--mostarda)}
+.feat-ic{width:42px;height:42px;display:grid;place-items:center;border-radius:10px;background:var(--apoio)}
+.feat-ic svg{width:22px;height:22px;stroke:var(--vinho);stroke-width:1.8;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.feat h3{font-family:var(--font-display);font-size:19px;font-weight:700;line-height:1.25;color:var(--vinho);margin-bottom:5px}
+.feat p{font-size:15.5px;line-height:1.5;color:var(--texto-2)}
 
-/* ---------- 05 BÔNUS ---------- */
-.bx-badge{display:inline-flex;align-items:center;gap:9px;margin-top:18px;padding:9px 18px;border-radius:999px;background:var(--mostarda);color:var(--texto);font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+/* ---------- 04 BENEFÍCIOS ---------- */
+.ben-panel{position:relative;max-width:760px;margin:0 auto;padding:clamp(28px,6vw,52px) clamp(20px,5vw,52px);border:1px solid rgba(217,164,65,.4);border-radius:calc(var(--radius) + 6px);background:linear-gradient(170deg,rgba(42,31,29,.35) 0%,rgba(42,31,29,.15) 100%);box-shadow:0 40px 80px -44px rgba(0,0,0,.9)}
+.ben-panel::before,.ben-panel::after{content:"";position:absolute;width:38px;height:38px;pointer-events:none}
+.ben-panel::before{top:-1px;left:-1px;border-top:2px solid var(--mostarda);border-left:2px solid var(--mostarda);border-top-left-radius:calc(var(--radius) + 6px)}
+.ben-panel::after{bottom:-1px;right:-1px;border-bottom:2px solid var(--mostarda);border-right:2px solid var(--mostarda);border-bottom-right-radius:calc(var(--radius) + 6px)}
+.ben-list{list-style:none;margin:0;padding:0}
+.ben-list li{display:flex;gap:14px;align-items:flex-start;padding-block:16px;font-size:clamp(16px,3.9vw,17.5px);line-height:1.5;color:rgba(251,247,243,.86)}
+.ben-list li + li{border-top:1px solid rgba(217,164,65,.22)}
+.ben-list li:first-child{padding-top:0}
+.ben-list li:last-child{padding-bottom:0}
+.ben-list b{color:var(--creme);font-weight:700}
+.ben-list .chk{margin-top:1px}
+
+/* ---------- 05 PARA QUEM É ---------- */
+.who-grid{display:grid;grid-template-columns:1fr;gap:14px;max-width:1080px;margin:0 auto}
+@media (min-width:680px){.who-grid{grid-template-columns:repeat(2,1fr);gap:16px}}
+@media (min-width:1000px){.who-grid{grid-template-columns:repeat(3,1fr);gap:18px}}
+.who{display:flex;flex-direction:column;align-items:center;text-align:center;padding:26px 22px 24px;border:1px solid var(--linha);border-radius:calc(var(--radius) + 4px);background:var(--branco);box-shadow:0 14px 30px -24px rgba(42,31,29,.5)}
+.who .chk{width:44px;height:44px;margin-bottom:14px;box-shadow:0 0 0 6px rgba(140,47,57,.1)}
+.who .chk svg{width:22px;height:22px}
+.who h3{font-family:var(--font-display);font-size:clamp(18.5px,4.5vw,20px);font-weight:700;line-height:1.26;color:var(--texto);text-wrap:balance}
+.who h3::after{content:"";display:block;width:30px;height:2px;margin:12px auto;background:var(--mostarda)}
+.who p{font-size:15.5px;line-height:1.5;color:var(--texto-2);max-width:34ch}
+.not-for{max-width:640px;margin:24px auto 0;padding:14px 18px;border:1px dashed var(--linha-2);border-radius:var(--radius);text-align:center;font-size:15px;color:var(--texto-2)}
+.not-for b{color:var(--vinho)}
+
+/* ---------- 06 TUDO QUE VOCÊ VAI RECEBER ---------- */
+.recv{position:relative;max-width:1060px;margin:0 auto;padding:clamp(24px,5.4vw,52px) clamp(20px,5vw,52px);border:1px solid var(--linha);border-radius:calc(var(--radius) + 8px);background:var(--branco);box-shadow:0 30px 60px -36px rgba(42,31,29,.55)}
+.recv::before{content:"";position:absolute;top:0;left:12%;right:12%;height:3px;border-radius:0 0 3px 3px;background:var(--vinho)}
+.recv-top{display:grid;grid-template-columns:1fr;gap:18px;align-items:center;text-align:center;padding-bottom:clamp(22px,4.6vw,32px);border-bottom:1px solid var(--linha)}
+.recv-mockup{max-width:min(320px,78vw);margin:0 auto}
+.recv-name{font-family:var(--font-display);font-size:clamp(23px,5.6vw,30px);font-weight:700;line-height:1.18;color:var(--vinho)}
+.recv-desc{margin-top:10px;font-size:clamp(16px,3.9vw,17.5px);line-height:1.55;color:var(--texto-2)}
+@media (min-width:820px){.recv-top{grid-template-columns:320px 1fr;gap:44px;text-align:left}.recv-mockup{max-width:none}}
+.recv-list{list-style:none;margin:clamp(20px,4vw,28px) 0 0;padding:0;display:grid;grid-template-columns:1fr;column-gap:36px}
+@media (min-width:760px){.recv-list{grid-template-columns:repeat(2,1fr)}}
+.recv-list li{display:flex;gap:13px;align-items:flex-start;padding-block:14px;border-bottom:1px solid var(--linha);font-size:16px;line-height:1.45;color:var(--texto-2)}
+.recv-list li b{display:block;color:var(--texto);font-weight:700;margin-bottom:2px}
+@media (max-width:759px){.recv-list li:last-child{border-bottom:0}}
+@media (min-width:760px){.recv-list li:nth-last-child(-n+2){border-bottom:0}}
+
+/* ---------- 07 BÔNUS ---------- */
+.bx-badge{display:inline-flex;align-items:center;gap:9px;margin-top:16px;padding:9px 18px;border-radius:999px;background:var(--mostarda);color:var(--texto);font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
 .bx-badge svg{width:18px;height:18px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
 .bx-grid{display:grid;grid-template-columns:1fr;gap:20px;max-width:460px;margin:0 auto}
 @media (min-width:760px){.bx-grid{grid-template-columns:repeat(2,1fr);max-width:1000px;gap:24px}}
@@ -230,81 +200,96 @@ button{font:inherit}
 .bx-num{position:absolute;top:14px;left:14px;z-index:2;padding:6px 12px;border-radius:999px;background:var(--mostarda);color:var(--texto);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .bx-body{display:flex;flex-direction:column;flex:1;padding:clamp(22px,5vw,28px)}
 .bx-body h3{font-family:var(--font-display);font-size:clamp(21px,5vw,24px);font-weight:700;line-height:1.22;color:var(--vinho)}
-.bx-body > p{margin-top:10px;font-size:16px;line-height:1.6;color:var(--texto-2)}
-.bx-list{list-style:none;margin:16px 0 22px;padding:16px 0 0;border-top:1px solid var(--linha);display:flex;flex-direction:column;gap:10px}
-.bx-list li{display:grid;grid-template-columns:auto 1fr;gap:10px;font-size:15.5px;line-height:1.48}
-.bx-list .chk{width:21px;height:21px;background:var(--mostarda)}
-.bx-list .chk svg{width:12px;height:12px;stroke:var(--texto)}
+.bx-body > p{margin-top:8px;font-size:16px;line-height:1.55;color:var(--texto-2)}
+.bx-list{list-style:none;margin:16px 0 20px;padding:16px 0 0;border-top:1px solid var(--linha);display:flex;flex-direction:column;gap:10px}
+.bx-list li{display:flex;gap:10px;align-items:flex-start;font-size:15.5px;line-height:1.45}
+.bx-list .chk{width:21px;height:21px}
+.bx-list .chk svg{width:12px;height:12px}
 .bx-inc{margin-top:auto;display:flex;align-items:center;justify-content:space-between;gap:10px;padding:9px 9px 9px 16px;border:1px solid var(--linha-2);border-radius:999px;background:var(--branco)}
 .bx-inc span{font-size:14.5px;color:var(--texto-3)}
-.bx-inc b{padding:7px 14px;border-radius:999px;background:var(--vinho);color:var(--creme);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
+.bx-inc b{padding:7px 16px;border-radius:999px;background:var(--vinho);color:var(--creme);font-size:13px;font-weight:700;letter-spacing:.1em;text-transform:uppercase}
 
-/* ---------- 06 OFERTA ---------- */
-.anchor{max-width:620px;margin:0 auto clamp(28px,5vw,40px);padding:16px 20px;border:1px solid rgba(217,164,65,.45);border-radius:var(--radius);background:rgba(42,31,29,.25);text-align:center;font-size:15.5px;line-height:1.55;color:rgba(251,247,243,.88)}
-.anchor small{display:block;margin-top:8px;font-size:12.5px;color:rgba(251,247,243,.62)}
-.offer{position:relative;max-width:620px;margin:0 auto;border-radius:16px;background:var(--creme);color:var(--texto);overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.85),0 0 0 1px rgba(217,164,65,.5)}
+/* ---------- 08 OFERTA ---------- */
+.anchor{max-width:600px;margin:0 auto clamp(26px,5vw,36px);text-align:center;font-size:15.5px;line-height:1.5;color:rgba(251,247,243,.88)}
+.anchor small{display:block;margin-top:6px;font-size:12.5px;color:rgba(251,247,243,.6)}
+.offer{position:relative;max-width:600px;margin:0 auto;border-radius:16px;background:var(--creme);color:var(--texto);overflow:hidden;box-shadow:0 40px 80px -40px rgba(0,0,0,.85),0 0 0 1px rgba(217,164,65,.5)}
 .offer::before{content:"";position:absolute;top:0;left:0;right:0;height:4px;background:var(--mostarda)}
-.offer-head{padding:clamp(32px,5.4vw,44px) clamp(22px,4.6vw,48px) clamp(24px,4vw,32px);text-align:center;border-bottom:1px solid var(--linha);background:linear-gradient(180deg,var(--branco),var(--creme))}
-.offer-badge{display:inline-flex;align-items:center;gap:8px;margin-bottom:14px;padding:6px 13px;border-radius:999px;background:var(--apoio);color:var(--vinho);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
+.offer-head{padding:clamp(30px,5.4vw,42px) clamp(20px,4.6vw,44px) clamp(22px,4vw,30px);text-align:center;border-bottom:1px solid var(--linha);background:linear-gradient(180deg,var(--branco),var(--creme))}
+.offer-badge{display:inline-flex;align-items:center;gap:8px;margin-bottom:12px;padding:6px 13px;border-radius:999px;background:var(--apoio);color:var(--vinho);font-size:12.5px;font-weight:700;letter-spacing:.12em;text-transform:uppercase}
 .offer-badge svg{width:14px;height:14px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round;stroke-linejoin:round}
-.offer-product{font-family:var(--font-display);font-size:clamp(22px,5vw,28px);font-weight:700;line-height:1.2;color:var(--vinho)}
-.offer-product small{display:block;margin-top:6px;font-family:var(--font-body);font-size:15.5px;font-weight:400;color:var(--texto-2)}
-.offer-mockup{max-width:min(360px,74vw);margin-top:20px}
-.offer-body{padding:clamp(28px,5vw,40px) clamp(22px,4.6vw,48px) 8px}
-.offer-group{display:flex;align-items:center;gap:14px;margin-bottom:12px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--vinho)}
+.offer-product{font-family:var(--font-display);font-size:clamp(22px,5.2vw,28px);font-weight:700;line-height:1.2;color:var(--vinho)}
+.offer-mockup{max-width:min(340px,72vw);margin:18px auto 0}
+.offer-body{padding:clamp(26px,5vw,38px) clamp(20px,4.6vw,44px) 6px}
+.offer-group{display:flex;align-items:center;gap:14px;margin-bottom:10px;font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--vinho)}
 .offer-group::before,.offer-group::after{content:"";flex:1;height:1px;background:var(--linha-2)}
-.offer-list{list-style:none;margin:0 auto;padding:0;max-width:100%}
-.offer-list li{display:grid;grid-template-columns:auto 1fr;gap:12px;padding-block:9px;font-size:16px;line-height:1.5;color:var(--texto)}
+.offer-list{list-style:none;margin:0;padding:0}
+.offer-list li{display:flex;gap:12px;align-items:flex-start;padding-block:8px;font-size:16px;line-height:1.45}
 .offer-list + .offer-group{margin-top:22px}
-.offer-list--bonus .chk{background:var(--mostarda)}
-.offer-list--bonus .chk svg{stroke:var(--texto)}
-.offer-price{margin-top:22px;padding:clamp(26px,4.6vw,36px) clamp(22px,4.4vw,44px) clamp(26px,4.4vw,34px);border-top:1px solid var(--linha);background:var(--apoio);text-align:center}
+.offer-bonus{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:10px}
+.offer-bonus li{display:grid;grid-template-columns:56px 1fr auto;gap:12px;align-items:center;padding:8px 10px 8px 8px;border:1px solid var(--linha);border-radius:10px;background:var(--branco)}
+.offer-bonus img{width:56px;height:56px;object-fit:cover;border-radius:6px;background:var(--apoio)}
+.offer-bonus span{font-size:15px;line-height:1.3}
+.offer-bonus small{display:block;font-size:12px;font-weight:700;letter-spacing:.1em;text-transform:uppercase;color:var(--texto-3)}
+.offer-bonus em{font-style:normal;padding:4px 9px;border-radius:999px;background:var(--apoio);color:var(--vinho);font-size:11.5px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+.offer-price{margin-top:22px;padding:clamp(24px,4.6vw,34px) clamp(20px,4.4vw,40px) clamp(24px,4.4vw,32px);border-top:1px solid var(--linha);background:var(--apoio);text-align:center}
 .offer-price-label{display:block;font-size:13px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--texto-2);margin-bottom:6px}
 .offer-amount{display:flex;align-items:flex-start;justify-content:center;gap:6px;font-family:var(--font-display);font-weight:700;line-height:1;color:var(--vinho);letter-spacing:-.03em}
 .offer-amount .cur{font-size:clamp(26px,6vw,34px);margin-top:.5em}
-.offer-amount .val{font-size:clamp(66px,17vw,104px)}
-.offer-cond{margin-top:12px;font-size:15.5px;color:var(--texto-2)}
+.offer-amount .val{font-size:clamp(66px,17vw,100px)}
+.offer-cond{margin-top:10px;font-size:15.5px;color:var(--texto-2)}
 .offer-cond b{color:var(--texto)}
-.offer-price .btn{width:100%;margin-top:22px}
-.offer .trust-item{color:var(--texto-2)}
-.offer .trust-item svg{stroke:var(--vinho)}
-.offer-legal{margin:16px auto 0;max-width:46ch;font-size:13px;line-height:1.5;color:var(--texto-3)}
+.offer-price .btn{width:100%;margin-top:20px}
+.offer-price .micro{color:var(--texto-2)}
+.offer-price .micro svg{stroke:var(--vinho)}
+.offer-legal{margin:14px auto 0;max-width:46ch;font-size:13px;line-height:1.5;color:var(--texto-3)}
 
-/* ---------- 07 GARANTIA ---------- */
-.guarantee{position:relative;max-width:760px;margin:0 auto;padding:clamp(32px,5.4vw,48px) clamp(22px,4.4vw,52px);border:1px solid var(--linha);border-radius:calc(var(--radius) + 6px);background:var(--branco);text-align:center;box-shadow:0 30px 60px -40px rgba(42,31,29,.5)}
-.seal{position:relative;width:clamp(116px,24vw,140px);height:clamp(116px,24vw,140px);margin:0 auto 24px;display:grid;place-items:center;border-radius:50%;background:var(--vinho);box-shadow:0 0 0 6px var(--creme),0 0 0 8px var(--mostarda),0 18px 36px -16px rgba(110,35,44,.8)}
+/* ---------- 09 GARANTIA ---------- */
+.guarantee{max-width:720px;margin:0 auto;padding:clamp(30px,5.4vw,46px) clamp(20px,4.4vw,48px);border:1px solid var(--linha);border-radius:calc(var(--radius) + 6px);background:var(--branco);text-align:center;box-shadow:0 30px 60px -40px rgba(42,31,29,.5)}
+.seal{position:relative;width:clamp(116px,24vw,136px);height:clamp(116px,24vw,136px);margin:0 auto 22px;display:grid;place-items:center;border-radius:50%;background:var(--vinho);box-shadow:0 0 0 6px var(--creme),0 0 0 8px var(--mostarda),0 18px 36px -16px rgba(110,35,44,.8)}
 .seal::after{content:"";position:absolute;inset:8px;border-radius:50%;border:1px dashed rgba(217,164,65,.7)}
 .seal-inner{display:flex;flex-direction:column;align-items:center;line-height:1}
-.seal-num{font-family:var(--font-display);font-size:clamp(44px,9vw,54px);font-weight:700;color:var(--creme);line-height:.95}
+.seal-num{font-family:var(--font-display);font-size:clamp(44px,9vw,52px);font-weight:700;color:var(--creme);line-height:.95}
 .seal-unit{margin-top:4px;font-size:12.5px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;color:var(--mostarda)}
-.guarantee h2{margin-bottom:16px}
-.guarantee p{font-size:clamp(16px,3.7vw,17.5px);line-height:1.64;color:var(--texto-2);max-width:58ch;margin:0 auto}
-.guarantee p+p{margin-top:12px}
-.guarantee p strong{color:var(--texto);font-weight:600}
+.guarantee h2{margin-bottom:14px}
+.guarantee p{font-size:clamp(16px,3.8vw,17.5px);line-height:1.6;color:var(--texto-2);max-width:50ch;margin:0 auto}
+.guarantee p strong{color:var(--texto);font-weight:700}
+.guarantee .action{margin-top:28px}
 
-/* ---------- 08 FAQ ---------- */
+/* ---------- 10 FAQ ---------- */
 .faq{max-width:780px;margin:0 auto;border-top:1px solid var(--linha-2)}
 .faq-item{border-bottom:1px solid var(--linha-2)}
 .faq-q{display:grid;grid-template-columns:auto 1fr auto;gap:14px;align-items:start;padding:20px 2px;cursor:pointer;list-style:none}
 .faq-q::-webkit-details-marker{display:none}
 .faq-q:focus-visible{outline:3px solid var(--mostarda);outline-offset:2px;border-radius:3px}
 .faq-n{font-size:13px;font-weight:700;letter-spacing:.08em;color:var(--vinho);line-height:1.9}
-.faq-q h3{font-family:var(--font-display);font-size:clamp(17px,3.9vw,19.5px);font-weight:600;line-height:1.38;color:var(--texto)}
+.faq-q h3{font-family:var(--font-display);font-size:clamp(17px,4vw,19.5px);font-weight:600;line-height:1.36;color:var(--texto)}
 .faq-sign{position:relative;width:24px;height:24px;margin-top:2px;transition:transform .3s}
 .faq-sign::before,.faq-sign::after{content:"";position:absolute;top:50%;left:50%;background:var(--vinho);transform:translate(-50%,-50%);transition:opacity .3s}
 .faq-sign::before{width:14px;height:2px}.faq-sign::after{width:2px;height:14px}
 .faq-item[open] .faq-sign{transform:rotate(180deg)}
 .faq-item[open] .faq-sign::after{opacity:0}
 .faq-a{padding:0 2px 22px 40px}
-.faq-a p{font-size:16.5px;line-height:1.66;color:var(--texto-2);max-width:62ch}
-.faq-a p strong{color:var(--texto);font-weight:600}
+.faq-a p{font-size:16.5px;line-height:1.6;color:var(--texto-2);max-width:60ch}
+.faq-a p + p{margin-top:8px}
 
 /* ---------- RODAPÉ ---------- */
-.footer{position:relative;padding-block:clamp(42px,6.4vw,60px);background:var(--texto);color:rgba(251,247,243,.72);text-align:center}
+.footer{padding-block:clamp(42px,6.4vw,60px);background:var(--texto);color:rgba(251,247,243,.72);text-align:center}
 .footer-title{font-family:var(--font-display);font-size:clamp(17px,3.6vw,19px);font-weight:700;color:var(--creme);margin-bottom:16px}
 .footer-rule{width:44px;height:2px;margin:0 auto 18px;background:var(--mostarda)}
 .footer-legal{max-width:68ch;margin:0 auto 10px;font-size:13px;line-height:1.6}
 .footer-copy{margin-top:20px;font-size:13.5px;font-weight:600;letter-spacing:.06em;color:var(--creme)}
+
+/* ---------- lightbox ---------- */
+.lightbox{position:fixed;inset:0;z-index:90;display:none;place-items:center;padding:clamp(14px,3vw,44px);background:rgba(42,31,29,.94);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px)}
+.lightbox.is-open{display:grid;animation:lb-in .22s ease both}
+@keyframes lb-in{from{opacity:0}to{opacity:1}}
+.lightbox img{max-width:min(900px,94vw);max-height:88vh;width:auto;height:auto;border-radius:var(--radius);border:1px solid rgba(217,164,65,.35)}
+.lb-btn{position:absolute;width:46px;height:46px;display:grid;place-items:center;border:1px solid rgba(217,164,65,.5);background:rgba(42,31,29,.85);color:var(--creme);cursor:pointer}
+.lb-btn svg{width:20px;height:20px;stroke:currentColor;stroke-width:2.2;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.lb-close{top:14px;right:14px;border-radius:var(--radius)}
+.lb-prev,.lb-next{top:50%;transform:translateY(-50%);border-radius:50%}
+.lb-prev{left:10px}.lb-next{right:10px}
+.lightbox.is-single .lb-prev,.lightbox.is-single .lb-next{display:none}
 
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
@@ -333,43 +318,29 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
 </head>
 <body>
 
-<!-- ═══════════════ BLOCO 01 — HERO ═══════════════ -->
+<!-- ═══════════════ 01 TOPO ═══════════════ -->
 <header class="hero">
   <div class="hero-bg" aria-hidden="true"></div>
   <div class="container hero-inner">
     <div class="hero-grid">
       <div class="hero-col">
-        <span class="niche">
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 3v6l-5 9a2 2 0 0 0 1.8 3h12.4a2 2 0 0 0 1.8-3l-5-9V3"/><path d="M8 3h8"/></svg>
-          Para médicos · Clínica, MFC e APS
-        </span>
-        <h1 class="h1">Guia de Bolso <i>H.&nbsp;pylori</i> <span class="yr">2026</span></h1>
+        <span class="niche">Para médicos · Edição 2026</span>
+        <h1 class="h1">Decida a conduta do H.&nbsp;pylori <em>em minutos</em>, com um guia de bolso no celular</h1>
         <div class="filete" aria-hidden="true"></div>
-        <p class="hero-sub">Conduta ambulatorial atualizada pelo V&nbsp;Consenso Brasileiro, pronta para consultar no celular</p>
-        <p class="lead">Chegou mais um laudo com <b>H. pylori positivo</b> e não há gastro por perto? Encontre <b>em minutos</b> quem testar, qual esquema prescrever, o que fazer no alérgico e na falha, e quando confirmar a cura, em fluxos e tabelas.</p>
+        <p class="hero-sub"><b>Guia de Bolso H. pylori 2026:</b> a conduta ambulatorial do V Consenso Brasileiro em fluxos e tabelas, para médicos.</p>
 
         <div class="mockup hero-mockup">
-          <img src="mockups/webp/principal.webp" alt="Guia de Bolso H. pylori 2026 aberto no computador e no celular, com a capa impressa em A4" width="1500" height="1500" fetchpriority="high" decoding="async">
+          <img src="mockups/webp/principal.webp" alt="Guia de Bolso H. pylori 2026 no computador, no celular e impresso em A4" width="1500" height="1500" fetchpriority="high" decoding="async">
         </div>
 
-        <ul class="hero-checks">
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span><b>4 etapas de consulta:</b> Testar, Tratar, Confirmar e Resgatar</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span><b>Realidade brasileira:</b> bismuto manipulado, vonoprazana off-label e rifabutina importada</span></li>
-          <li><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12.5l4.2 4.2L19 7"/></svg><span><b>+ 4 bônus:</b> receitas prontas, exames por momento, preparo do teste e quando encaminhar</span></li>
-        </ul>
-
-        <div class="hero-action on-dark">
-          <button type="button" class="btn btn--gold js-goto-oferta">
-            QUERO O GUIA DE BOLSO
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-          </button>
-          <div class="trust">
-            <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg>Produto digital</span>
-            <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>7 dias de garantia</span>
+        <div class="action on-dark">
+          <button type="button" class="btn btn--gold js-goto-oferta">QUERO DECIDIR EM MINUTOS <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          <div class="micro">
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span>
+            <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>PDF para celular e impressão</span>
           </div>
         </div>
       </div>
-
       <div class="mockup hero-mockup-desk" aria-hidden="true">
         <img src="mockups/webp/principal.webp" alt="" width="1500" height="1500" decoding="async">
       </div>
@@ -378,67 +349,19 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
   <div class="frame" aria-hidden="true"></div>
 </header>
 
-<!-- ═══════════════ BLOCO 02 — PARA QUEM É ═══════════════ -->
-<section class="section bg-creme" id="para-quem">
-  <div class="container">
-    <div class="section-head">
-      <span class="eyebrow">Para quem é</span>
-      <h2 class="h2">Feito para o médico que <em>decide sozinho</em> a conduta do H.&nbsp;pylori</h2>
-    </div>
-    <div class="ideal-grid">
-      <article class="ideal-card">
-        <span class="ideal-num">01</span>
-        <h3>Atende dispepsia e recebe laudo positivo toda semana</h3>
-        <p>Na UBS/ESF, no convênio, no ambulatório ou no consultório, sem gastroenterologista por perto para tirar a dúvida.</p>
-      </article>
-      <article class="ideal-card">
-        <span class="ideal-num">02</span>
-        <h3>Fica na dúvida sobre esquema e duração</h3>
-        <p>"Ainda é aquele esquema de sempre? São 10 ou 14 dias?" Quer a resposta alinhada ao consenso brasileiro mais recente.</p>
-      </article>
-      <article class="ideal-card">
-        <span class="ideal-num">03</span>
-        <h3>Precisa conduzir o alérgico à penicilina e a falha</h3>
-        <p>Alternativa para alérgicos, segunda linha, resgate e teste de suscetibilidade, com o que existe de fato no Brasil.</p>
-      </article>
-      <article class="ideal-card">
-        <span class="ideal-num">04</span>
-        <h3>Quer pedir o controle de cura no momento certo</h3>
-        <p>Qual teste usar, quanto tempo esperar e o que o paciente precisa suspender antes, para evitar falso-negativo.</p>
-      </article>
-      <article class="ideal-card">
-        <span class="ideal-num">05</span>
-        <h3>Não tem tempo de ler o consenso inteiro</h3>
-        <p>Generalista, médico de família ou recém-formado que consulta referências no celular entre um atendimento e outro.</p>
-      </article>
-    </div>
-    <p class="not-for"><b>Não é para pacientes.</b> O material é de uso exclusivo de profissionais de saúde e não serve para automedicação.</p>
-
-    <div class="section-action">
-      <button type="button" class="btn js-goto-oferta">QUERO O GUIA DE BOLSO <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <div class="trust">
-        <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Produto digital</span>
-        <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>7 dias de garantia</span>
-      </div>
-    </div>
-  </div>
-  <div class="frame" aria-hidden="true"></div>
-</section>
-
-<!-- ═══════════════ BLOCO 03 — POR DENTRO (carrossel) ═══════════════ -->
+<!-- ═══════════════ 02 VEJA POR DENTRO ═══════════════ -->
 <section class="section bg-escuro on-dark" id="por-dentro">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Por dentro</span>
-      <h2 class="h2">Veja as páginas <em>antes de comprar</em></h2>
-      <p class="section-sub">Páginas reais do guia e dos bônus, no celular, no tablet, no computador e impressas em A4.</p>
+      <h2 class="h2">Veja a conduta pronta, <em>página por página</em></h2>
+      <p class="section-sub">Páginas reais do guia e dos bônus, no celular, no tablet, no computador e impressas.</p>
     </div>
   </div>
 
   <div class="marquee">
     <div class="marquee-viewport" id="marqueeViewport">
       <div class="marquee-track" id="marqueeTrack">
-        <button type="button" class="slide" data-src="carrossel/webp/01.webp"><img src="carrossel/webp/01.webp" alt="Capa do Guia de Bolso H. pylori 2026 impressa em A4, com as quatro etapas: Testar, Tratar, Confirmar e Resgatar" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">01/10</span></button>
+        <button type="button" class="slide" data-src="carrossel/webp/01.webp"><img src="carrossel/webp/01.webp" alt="Capa do Guia de Bolso H. pylori 2026 impressa em A4, com as etapas Testar, Tratar, Confirmar e Resgatar" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">01/10</span></button>
         <button type="button" class="slide" data-src="carrossel/webp/02.webp"><img src="carrossel/webp/02.webp" alt="Página O caminho do paciente em quatro etapas, no celular" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">02/10</span></button>
         <button type="button" class="slide" data-src="carrossel/webp/03.webp"><img src="carrossel/webp/03.webp" alt="Página Qual exame pedir e como preparar, no tablet" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">03/10</span></button>
         <button type="button" class="slide" data-src="carrossel/webp/04.webp"><img src="carrossel/webp/04.webp" alt="Fluxograma da escolha do esquema de primeira linha, no notebook" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">04/10</span></button>
@@ -450,110 +373,166 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
         <button type="button" class="slide" data-src="carrossel/webp/10.webp"><img src="carrossel/webp/10.webp" alt="Visão geral do kit: o guia no computador, no celular e impresso, com os 4 bônus" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">10/10</span></button>
       </div>
     </div>
-    <p class="marquee-hint">
-      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>
-      Arraste para o lado · toque para ampliar
-    </p>
+    <p class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Arraste para o lado · toque para ampliar</p>
   </div>
 
   <div class="container">
-    <div class="section-action">
-      <button type="button" class="btn btn--gold js-goto-oferta">QUERO O GUIA DE BOLSO <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <div class="trust">
-        <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Produto digital</span>
-        <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>7 dias de garantia</span>
+    <div class="action">
+      <button type="button" class="btn btn--gold js-goto-oferta">QUERO A CONDUTA NO BOLSO <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="micro">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>PDF para celular e impressão</span>
       </div>
     </div>
   </div>
   <div class="frame" aria-hidden="true"></div>
 </section>
 
-<!-- ═══════════════ BLOCO 04 — TUDO QUE VOCÊ RECEBE ═══════════════ -->
+<!-- ═══════════════ 03 COMO É CADA ETAPA ═══════════════ -->
+<section class="section bg-creme" id="etapas">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h2">As 4 etapas do guia <em>possuem:</em></h2>
+      <p class="section-sub">Testar, Tratar, Confirmar e Resgatar. Cada uma montada para você achar a resposta de olho.</p>
+    </div>
+
+    <div class="example">
+      <button type="button" class="example-btn js-zoom" data-src="carrossel/webp/03.webp" data-alt="Exemplo: página Qual exame pedir e como preparar, da etapa Testar">
+        <img src="carrossel/webp/03.webp" alt="Exemplo: página Qual exame pedir e como preparar, da etapa Testar" width="1080" height="1350" loading="lazy" decoding="async">
+        <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg>Ampliar</span>
+      </button>
+      <p class="example-cap">Exemplo: etapa Testar · toque para ampliar</p>
+    </div>
+
+    <div class="feat-grid">
+      <article class="feat">
+        <span class="feat-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="4" rx="1"/><rect x="3" y="15" width="6" height="5" rx="1"/><rect x="15" y="15" width="6" height="5" rx="1"/><path d="M12 7v4M6 15v-2h12v2"/></svg></span>
+        <div><h3>Fluxogramas de decisão</h3><p>Veja o próximo passo na hora, sem ler parágrafos.</p></div>
+      </article>
+      <article class="feat">
+        <span class="feat-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M3 9h18M3 14h18M9 9v11"/></svg></span>
+        <div><h3>Tabelas de esquemas</h3><p>Monte a receita rápido: remédios de cada linha lado a lado.</p></div>
+      </article>
+      <article class="feat">
+        <span class="feat-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg></span>
+        <div><h3>Quadros de preparo e prazos</h3><p>Saiba o que suspender e quanto esperar antes de cada exame.</p></div>
+      </article>
+      <article class="feat">
+        <span class="feat-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6h11M9 12h11M9 18h11"/><path d="M3.5 6l1.2 1.2L7 5M3.5 12l1.2 1.2L7 11M3.5 18l1.2 1.2L7 17"/></svg></span>
+        <div><h3>Checklists</h3><p>Confira em segundos se nada ficou para trás.</p></div>
+      </article>
+      <article class="feat">
+        <span class="feat-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M15 3v4h4M9 12h7M9 16h5"/></svg></span>
+        <div><h3>Recomendação do consenso citada</h3><p>Confira a fonte quando quiser: a recomendação aparece na página.</p></div>
+      </article>
+      <article class="feat">
+        <span class="feat-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-5.4-7-11a7 7 0 0 1 14 0c0 5.6-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>
+        <div><h3>Realidade brasileira</h3><p>Prescreva com o que existe aqui: bismuto manipulado, vonoprazana e rifabutina.</p></div>
+      </article>
+    </div>
+
+    <div class="action">
+      <button type="button" class="btn js-goto-oferta">QUERO DECIDIR EM MINUTOS <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="micro">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>PDF para celular e impressão</span>
+      </div>
+    </div>
+  </div>
+  <div class="frame" aria-hidden="true"></div>
+</section>
+
+<!-- ═══════════════ 04 BENEFÍCIOS ═══════════════ -->
+<section class="section bg-vinho on-dark" id="beneficios">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h2">Conduta com confiança <em>sem parar a consulta para pesquisar</em></h2>
+    </div>
+    <div class="ben-panel">
+      <ul class="ben-list">
+        <li><span class="chk chk--gold"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Escolha o esquema sem dúvida.</b> Primeira linha, duração e alternativas na mesma página.</span></li>
+        <li><span class="chk chk--gold"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Não trave no alérgico à penicilina.</b> A alternativa já está na etapa Tratar.</span></li>
+        <li><span class="chk chk--gold"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Saiba o que fazer quando não erradica.</b> Segunda linha, resgate e teste de suscetibilidade.</span></li>
+        <li><span class="chk chk--gold"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Peça o controle de cura na hora certa.</b> Com o preparo que evita falso-negativo.</span></li>
+        <li><span class="chk chk--gold"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Prescreva com o que existe no Brasil.</b> Bismuto manipulado, vonoprazana off-label, rifabutina importada.</span></li>
+        <li><span class="chk chk--gold"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Encaminhe só quando precisa.</b> Sinais de alarme e critérios de endoscopia em um mapa.</span></li>
+      </ul>
+    </div>
+    <div class="action">
+      <button type="button" class="btn btn--gold js-goto-oferta">QUERO ESSA SEGURANÇA <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="micro">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>PDF para celular e impressão</span>
+      </div>
+    </div>
+  </div>
+  <div class="frame" aria-hidden="true"></div>
+</section>
+
+<!-- ═══════════════ 05 PARA QUEM É ═══════════════ -->
+<section class="section bg-apoio" id="para-quem">
+  <div class="container">
+    <div class="section-head">
+      <h2 class="h2">Ideal para <em>você que…</em></h2>
+    </div>
+    <div class="who-grid">
+      <article class="who"><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><h3>Você que recebe laudo positivo toda semana</h3><p>Na UBS, no convênio, no ambulatório ou no consultório.</p></article>
+      <article class="who"><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><h3>Você que fica na dúvida: 10 ou 14 dias?</h3><p>E quer a resposta alinhada ao consenso de 2026.</p></article>
+      <article class="who"><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><h3>Você que trava no paciente alérgico</h3><p>E não sabe qual esquema usar sem penicilina.</p></article>
+      <article class="who"><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><h3>Você que não sabe o que fazer na falha</h3><p>Quando o paciente volta com o teste ainda positivo.</p></article>
+      <article class="who"><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><h3>Você que decide sozinho</h3><p>Sem gastroenterologista por perto para tirar a dúvida.</p></article>
+      <article class="who"><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><h3>Você que consulta tudo no celular</h3><p>Entre um paciente e outro, sem tempo de ler o consenso.</p></article>
+    </div>
+    <p class="not-for"><b>Não é para pacientes.</b> Material de uso exclusivo de profissionais de saúde. Não serve para automedicação.</p>
+  </div>
+  <div class="frame" aria-hidden="true"></div>
+</section>
+
+<!-- ═══════════════ 06 TUDO QUE VOCÊ VAI RECEBER HOJE ═══════════════ -->
 <section class="section bg-creme" id="entregaveis">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">O que você está comprando</span>
-      <h2 class="h2">Tudo que você <em>recebe</em></h2>
+      <h2 class="h2">Tudo que você vai receber <em>hoje</em></h2>
     </div>
-
-    <div class="recv-panel">
+    <div class="recv">
       <div class="recv-top">
-        <h3 class="recv-title">Do laudo positivo ao controle de cura, <em>numa sequência só</em></h3>
-        <p class="recv-intro">Logo após a confirmação do pagamento, você recebe <b>o link de uma pasta do Google Drive</b> com o guia e os 4 bônus em <b>PDF A4</b>, para abrir no celular, no tablet ou no computador e para imprimir.</p>
-      </div>
-
-      <div class="mockup recv-mockup">
-        <img src="mockups/webp/principal.webp" alt="Guia de Bolso H. pylori 2026 no computador, no celular e impresso" width="1500" height="1500" decoding="async">
-      </div>
-
-      <div class="recv-desc">
-        <h4>Guia de Bolso H. pylori 2026</h4>
-        <p>Abre com um <b>Guia de início rápido de 1 página</b>, que mostra onde fica cada resposta, e segue com as 4 etapas da conduta ambulatorial, baseadas no V Consenso Brasileiro sobre H. pylori (2026), com a fonte citada no próprio guia.</p>
-        <p>Não é para estudar: é para consultar entre um paciente e outro.</p>
-        <div class="stats">
-          <div class="stat"><b>1</b><span>guia de início rápido</span></div>
-          <div class="stat"><b>4</b><span>etapas de consulta</span></div>
-          <div class="stat"><b>4</b><span>bônus incluídos</span></div>
-          <div class="stat"><b>A4</b><span>PDF para tela e impressão</span></div>
+        <div class="mockup recv-mockup">
+          <img src="mockups/webp/principal.webp" alt="Guia de Bolso H. pylori 2026 no computador, no celular e impresso" width="1500" height="1500" decoding="async">
+        </div>
+        <div>
+          <h3 class="recv-name">Guia de Bolso H.&nbsp;pylori 2026</h3>
+          <p class="recv-desc">Do laudo positivo ao controle de cura, numa sequência só. Baseado no V Consenso Brasileiro.</p>
         </div>
       </div>
-
-      <div class="recv-full">
-        <div class="split">As 4 etapas do guia</div>
-        <div class="etapas">
-          <div class="etapa"><span class="etapa-n">1</span><div><h5>Testar</h5><p>Indicações, método e preparo do exame.</p></div></div>
-          <div class="etapa"><span class="etapa-n">2</span><div><h5>Tratar</h5><p>Primeira linha e alternativa para alérgicos.</p></div></div>
-          <div class="etapa"><span class="etapa-n">3</span><div><h5>Confirmar</h5><p>Controle de cura: quando e como testar.</p></div></div>
-          <div class="etapa"><span class="etapa-n">4</span><div><h5>Resgatar</h5><p>Segunda linha, resgate e teste de suscetibilidade.</p></div></div>
-        </div>
-      </div>
-
-      <div class="recv-full">
-        <div class="split">Em cada etapa você encontra</div>
-        <ul class="anatomy">
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b>Fluxogramas</b> <span>para decidir o próximo passo</span></div></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b>Tabelas de esquemas</b> <span>com os medicamentos de cada linha</span></div></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b>Quadros e checklists</b> <span>de preparo e intervalos antes do teste</span></div></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b>Grau de recomendação</b> <span>do consenso em destaque</span> <span class="pill-demo">Rec.</span></div></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b>Realidade brasileira</b> <span>de prescrição: bismuto manipulado, vonoprazana off-label, rifabutina importada</span></div></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><div><b>Alertas</b> <span class="box-demo">Pare e encaminhe</span> <span>para quando sair do fluxo</span></div></li>
-        </ul>
-      </div>
-
-      <div class="recv-full quick">
-        <h4>Sua primeira vitória: <em>a resposta do próximo atendimento, em minutos</em></h4>
-        <p>Assim que o link chegar:</p>
-        <ol>
-          <li><span>Abra o link de acesso e baixe o <b>Guia de Bolso H. pylori 2026</b>.</span></li>
-          <li><span>Salve no celular. No iPhone: Compartilhar → Salvar em Arquivos. No Android: marque como favorito no Google Drive ou no app de arquivos.</span></li>
-          <li><span>Abra o <b>Guia de início rápido</b>, na primeira página.</span></li>
-          <li><span>Pense na dúvida do seu próximo atendimento (testar, tratar, confirmar ou resgatar) e vá direto à etapa correspondente.</span></li>
-          <li><span>Na próxima consulta com laudo positivo, abra a etapa Tratar e use o bônus <b>Receitas Prontas</b> para montar a prescrição.</span></li>
-        </ol>
-      </div>
-
-      <p class="recv-full recv-note">Sem assinatura e sem atualização contínua: se o consenso mudar de forma relevante, sai uma nova edição.</p>
+      <ul class="recv-list">
+        <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Guia de início rápido</b>Ache em minutos onde está cada resposta. Uma página só.</span></li>
+        <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Etapa Testar</b>Saiba quem testar, qual exame pedir e como preparar.</span></li>
+        <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Etapa Tratar</b>Monte a primeira linha e a opção para o alérgico.</span></li>
+        <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Etapa Confirmar</b>Peça o controle de cura no momento certo.</span></li>
+        <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Etapa Resgatar</b>Conduza a falha: segunda linha, resgate e suscetibilidade.</span></li>
+        <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Fonte citada no guia</b>Baseado no V Consenso Brasileiro sobre H. pylori (2026).</span></li>
+        <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>PDF A4 para tela e papel</b>Consulte no celular, no computador ou imprima.</span></li>
+        <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Acesso imediato</b>Link do Google Drive logo após a confirmação do pagamento.</span></li>
+      </ul>
     </div>
-
-    <div class="section-action">
-      <button type="button" class="btn js-goto-oferta">QUERO O GUIA DE BOLSO <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <div class="trust">
-        <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Produto digital</span>
-        <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>7 dias de garantia</span>
+    <div class="action">
+      <button type="button" class="btn js-goto-oferta">QUERO A CONDUTA NO BOLSO <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="micro">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>PDF para celular e impressão</span>
       </div>
     </div>
   </div>
   <div class="frame" aria-hidden="true"></div>
 </section>
 
-<!-- ═══════════════ BLOCO 05 — BÔNUS ═══════════════ -->
+<!-- ═══════════════ 07 BÔNUS ═══════════════ -->
 <section class="section bg-apoio" id="bonus">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Bônus</span>
-      <h2 class="h2">E vem com 4 bônus para <em>usar no consultório</em></h2>
-      <p class="section-sub">Volumes complementares do guia, incluídos na compra.</p>
-      <span class="bx-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M12 8v13M3 12h18M12 8c-1.5-3-5-4-5-1.5S10 8 12 8zm0 0c1.5-3 5-4 5-1.5S14 8 12 8z"/></svg>4 bônus incluídos</span>
+      <h2 class="h2">E não para por aí… <em>tem mais!</em></h2>
+      <p class="section-sub">Você também recebe 4 bônus para usar direto no consultório.</p>
+      <span class="bx-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="13" rx="1.5"/><path d="M12 8v13M3 12h18M12 8c-1.5-3-5-4-5-1.5S10 8 12 8zm0 0c1.5-3 5-4 5-1.5S14 8 12 8z"/></svg>4 bônus inclusos</span>
     </div>
 
     <div class="bx-grid">
@@ -561,85 +540,81 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
         <div class="bx-media"><span class="bx-num">Bônus 01</span><img src="mockups/webp/bonus1.webp" alt="Bônus Receitas Prontas H. pylori no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
         <div class="bx-body">
           <h3>Receitas Prontas H.&nbsp;pylori</h3>
-          <p>Sai da etapa Tratar direto para a receita.</p>
+          <p>Saia da etapa Tratar com a receita já montada.</p>
           <ul class="bx-list">
-            <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Modelos de prescrição por cenário: primeira linha, alérgico, segunda linha e resgate</span></li>
+            <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Modelos por cenário: primeira linha, alérgico, segunda linha e resgate</span></li>
             <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Receita do bismuto manipulado</span></li>
             <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Pedido do exame de controle</span></li>
           </ul>
-          <div class="bx-inc"><span>PDF A4</span><b>Incluído</b></div>
+          <div class="bx-inc"><span>PDF A4</span><b>Incluso</b></div>
         </div>
       </article>
-
       <article class="bx-card">
         <div class="bx-media"><span class="bx-num">Bônus 02</span><img src="mockups/webp/bonus2.webp" alt="Bônus Exames por Momento no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
         <div class="bx-body">
           <h3>Exames por Momento</h3>
-          <p>O que solicitar em cada etapa do atendimento.</p>
+          <p>Peça o exame certo em cada fase, com o texto pronto.</p>
           <ul class="bx-list">
             <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Teste positivo, antes ou durante o tratamento</span></li>
             <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Controle de cura e após falha</span></li>
-            <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Texto pronto para o pedido de exame</span></li>
+            <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Texto pronto para o pedido</span></li>
           </ul>
-          <div class="bx-inc"><span>PDF A4</span><b>Incluído</b></div>
+          <div class="bx-inc"><span>PDF A4</span><b>Incluso</b></div>
         </div>
       </article>
-
       <article class="bx-card">
         <div class="bx-media"><span class="bx-num">Bônus 03</span><img src="mockups/webp/bonus3.webp" alt="Bônus Checklist Preparo Certo no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
         <div class="bx-body">
           <h3>Checklist Preparo Certo</h3>
-          <p>Para o teste de controle não dar falso-negativo.</p>
+          <p>Evite o falso-negativo no teste de controle.</p>
           <ul class="bx-list">
-            <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>O que o paciente deve suspender antes do teste</span></li>
+            <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>O que o paciente deve suspender</span></li>
             <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Por quanto tempo suspender cada item</span></li>
-            <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Pronto para entregar ao paciente</span></li>
+            <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Antes do teste de controle de cura</span></li>
           </ul>
-          <div class="bx-inc"><span>PDF A4</span><b>Incluído</b></div>
+          <div class="bx-inc"><span>PDF A4</span><b>Incluso</b></div>
         </div>
       </article>
-
       <article class="bx-card">
         <div class="bx-media"><span class="bx-num">Bônus 04</span><img src="mockups/webp/bonus4.webp" alt="Bônus Mapa Pare e Encaminhe no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
         <div class="bx-body">
           <h3>Mapa Pare e Encaminhe</h3>
-          <p>Para o paciente que não se encaixa no fluxograma.</p>
+          <p>Saiba quando o caso sai do fluxograma.</p>
           <ul class="bx-list">
-            <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Sinais de alarme, idade, falhas repetidas e familiares de câncer gástrico</span></li>
+            <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Sinais de alarme, idade e falhas repetidas</span></li>
             <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Quando pedir endoscopia</span></li>
             <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Quando encaminhar ao gastroenterologista</span></li>
           </ul>
-          <div class="bx-inc"><span>PDF A4</span><b>Incluído</b></div>
+          <div class="bx-inc"><span>PDF A4</span><b>Incluso</b></div>
         </div>
       </article>
     </div>
 
-    <div class="section-action">
-      <button type="button" class="btn js-goto-oferta">QUERO O GUIA + 4 BÔNUS <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <div class="trust">
-        <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Produto digital</span>
-        <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>7 dias de garantia</span>
+    <div class="action">
+      <button type="button" class="btn js-goto-oferta">QUERO O GUIA E OS 4 BÔNUS <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <div class="micro">
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span>
+        <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>PDF para celular e impressão</span>
       </div>
     </div>
   </div>
   <div class="frame" aria-hidden="true"></div>
 </section>
 
-<!-- ═══════════════ BLOCO 06 — OFERTA ═══════════════ -->
+<!-- ═══════════════ 08 OFERTA ═══════════════ -->
 <section class="section bg-vinho on-dark" id="oferta">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Oferta</span>
-      <h2 class="h2">O guia completo + <em>os 4 bônus</em></h2>
-      <p class="section-sub">Um único pagamento, sem mensalidade e sem assinatura.</p>
+      <h2 class="h2">Tenha a conduta do H.&nbsp;pylori <em>sempre no bolso</em></h2>
+      <p class="section-sub">Um pagamento, sem mensalidade e sem assinatura.</p>
     </div>
 
-    <p class="anchor">Apps de conduta cobram assinatura anual, e livros de fluxos custam perto de R$&nbsp;190. O Guia de Bolso H.&nbsp;pylori 2026 sai por <b>R$&nbsp;19,90</b>, pagamento único, com 4 bônus incluídos.<small>Referências: plano anual de app de conduta a R$ 718,80 (2023, Portal Afya); livro de fluxos a R$ 189,90 (Martins Fontes, nov/2026).</small></p>
+    <p class="anchor">Apps de conduta cobram assinatura anual. Livros de fluxos custam perto de R$&nbsp;190.<small>Referências: plano anual de app de conduta a R$ 718,80 (2023, Portal Afya); livro de fluxos a R$ 189,90 (Martins Fontes, nov/2026).</small></p>
 
     <div class="offer">
       <div class="offer-head">
-        <span class="offer-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span>
-        <h3 class="offer-product">Guia de Bolso H.&nbsp;pylori 2026<small>Conduta ambulatorial atualizada pelo V Consenso Brasileiro</small></h3>
+        <span class="offer-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso completo</span>
+        <h3 class="offer-product">Guia de Bolso H.&nbsp;pylori 2026 + 4 bônus</h3>
         <div class="mockup offer-mockup">
           <img src="mockups/webp/principal.webp" alt="Guia de Bolso H. pylori 2026" width="1500" height="1500" decoding="async">
         </div>
@@ -650,30 +625,28 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
         <ul class="offer-list">
           <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Guia de Bolso H. pylori 2026 em PDF A4</span></li>
           <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Guia de início rápido de 1 página</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>4 etapas: Testar, Tratar, Confirmar e Resgatar, em fluxogramas, tabelas, quadros e checklists</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Baseado no V Consenso Brasileiro (2026), com a fonte citada</span></li>
+          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>4 etapas: Testar, Tratar, Confirmar e Resgatar</span></li>
+          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Fluxogramas, tabelas, quadros e checklists</span></li>
+          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Baseado no V Consenso Brasileiro (2026)</span></li>
           <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span>Para o celular, o computador e para imprimir</span></li>
         </ul>
-        <div class="offer-group">+ 4 bônus incluídos</div>
-        <ul class="offer-list offer-list--bonus">
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Bônus 01:</b> Receitas Prontas H. pylori</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Bônus 02:</b> Exames por Momento</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Bônus 03:</b> Checklist Preparo Certo</span></li>
-          <li><span class="chk"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.2 4.2L19 7"/></svg></span><span><b>Bônus 04:</b> Mapa Pare e Encaminhe</span></li>
+        <div class="offer-group">+ 4 bônus inclusos</div>
+        <ul class="offer-bonus">
+          <li><img src="mockups/webp/bonus1.webp" alt="" width="56" height="56" decoding="async"><span><small>Bônus 01</small>Receitas Prontas H. pylori</span><em>Incluso</em></li>
+          <li><img src="mockups/webp/bonus2.webp" alt="" width="56" height="56" decoding="async"><span><small>Bônus 02</small>Exames por Momento</span><em>Incluso</em></li>
+          <li><img src="mockups/webp/bonus3.webp" alt="" width="56" height="56" decoding="async"><span><small>Bônus 03</small>Checklist Preparo Certo</span><em>Incluso</em></li>
+          <li><img src="mockups/webp/bonus4.webp" alt="" width="56" height="56" decoding="async"><span><small>Bônus 04</small>Mapa Pare e Encaminhe</span><em>Incluso</em></li>
         </ul>
       </div>
 
       <div class="offer-price">
         <span class="offer-price-label">Pagamento único</span>
         <div class="offer-amount" aria-label="R$ 19,90"><span class="cur">R$</span><span class="val">19,90</span></div>
-        <p class="offer-cond"><b>Pix ou cartão em 1x</b> · sem assinatura · acesso pelo link do Google Drive logo após a confirmação</p>
-        <a href="https://pay.wiapy.com/_LyQHpYS5Ug" class="btn" id="checkoutBtn" rel="noopener">
-          QUERO MEU GUIA AGORA
-          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
-        </a>
-        <div class="trust">
-          <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="11" width="14" height="10" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>Pagamento seguro pela Wiapy</span>
-          <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>7 dias de garantia</span>
+        <p class="offer-cond"><b>Pix ou cartão em 1x</b> · sem assinatura</p>
+        <a href="https://pay.wiapy.com/_LyQHpYS5Ug" class="btn" id="checkoutBtn" rel="noopener">QUERO MEU GUIA AGORA <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="micro">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>Garantia de 7 dias</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span>
         </div>
         <p class="offer-legal">Material de apoio à decisão clínica, de uso exclusivo de profissionais de saúde. Não substitui o julgamento médico, a bula nem o texto original do consenso.</p>
       </div>
@@ -682,19 +655,18 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
   <div class="frame" aria-hidden="true"></div>
 </section>
 
-<!-- ═══════════════ BLOCO 07 — GARANTIA ═══════════════ -->
+<!-- ═══════════════ 09 GARANTIA ═══════════════ -->
 <section class="section bg-creme" id="garantia">
   <div class="container">
     <div class="guarantee">
       <div class="seal" aria-hidden="true"><span class="seal-inner"><span class="seal-num">7</span><span class="seal-unit">Dias</span></span></div>
-      <h2 class="h2">Garantia incondicional de <em>7 dias</em></h2>
-      <p>Abra o guia, consulte as etapas e use os bônus nos seus atendimentos. Se não gostar, <strong>peça o reembolso integral pela Wiapy dentro de 7 dias da compra</strong>, sem precisar justificar.</p>
-      <p>O risco de testar é todo nosso: você paga R$ 19,90 uma única vez e decide com o material nas mãos.</p>
-      <div class="section-action">
-        <button type="button" class="btn js-goto-oferta">QUERO O GUIA COM GARANTIA <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-        <div class="trust">
-          <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Produto digital</span>
-          <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>7 dias de garantia</span>
+      <h2 class="h2">Use o guia por 7 dias <em>sem risco</em></h2>
+      <p>Abra, consulte e use nos seus atendimentos. Se não gostar, <strong>peça o reembolso integral pela plataforma de compra em até 7 dias</strong>, sem justificar.</p>
+      <div class="action">
+        <button type="button" class="btn js-goto-oferta">QUERO TESTAR SEM RISCO <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <div class="micro">
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso imediato</span>
+          <span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>PDF para celular e impressão</span>
         </div>
       </div>
     </div>
@@ -702,46 +674,33 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
   <div class="frame" aria-hidden="true"></div>
 </section>
 
-<!-- ═══════════════ BLOCO 08 — PERGUNTAS FREQUENTES ═══════════════ -->
+<!-- ═══════════════ 10 PERGUNTAS FREQUENTES ═══════════════ -->
 <section class="section bg-apoio" id="faq">
   <div class="container">
     <div class="section-head">
-      <span class="eyebrow">Dúvidas</span>
-      <h2 class="h2">Perguntas <em>frequentes</em></h2>
+      <h2 class="h2">Dúvidas <em>frequentes</em></h2>
     </div>
     <div class="faq">
-      <details class="faq-item"><summary class="faq-q"><span class="faq-n">01</span><h3>Como recebo o material?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>Logo após a confirmação do pagamento, você recebe o link de acesso a uma pasta do Google Drive com o guia e os 4 bônus em PDF.</p></div></details>
+      <details class="faq-item"><summary class="faq-q"><span class="faq-n">01</span><h3>Como e quando recebo o material?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>Logo após a confirmação do pagamento. Você recebe o link de uma pasta do Google Drive com o guia e os 4 bônus em PDF.</p></div></details>
       <details class="faq-item"><summary class="faq-q"><span class="faq-n">02</span><h3>Funciona no celular?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>Sim. Os PDFs em A4 abrem no celular, no tablet e no computador, e também podem ser impressos.</p></div></details>
-      <details class="faq-item"><summary class="faq-q"><span class="faq-n">03</span><h3>Quem pode comprar?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>O material é de uso exclusivo de profissionais de saúde. Não serve para automedicação nem substitui uma consulta médica.</p></div></details>
-      <details class="faq-item"><summary class="faq-q"><span class="faq-n">04</span><h3>Tem de graça no Google, no consenso ou no resumo da sociedade. Por que comprar?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>A informação existe, mas espalhada e longa. O guia junta tudo em 4 etapas, no formato de consulta, com a realidade brasileira de prescrição e receitas prontas. <strong>Você paga pelo tempo que deixa de perder, não pela informação.</strong></p></div></details>
-      <details class="faq-item"><summary class="faq-q"><span class="faq-n">05</span><h3>Já tenho app de conduta. O guia serve para mim?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>O app cobre centenas de temas. O guia é só H. pylori, do teste ao resgate, com alérgicos, falha terapêutica e o que muda no Brasil. Por R$ 19,90, pagamento único, ele complementa o app sem substituí-lo.</p></div></details>
-      <details class="faq-item"><summary class="faq-q"><span class="faq-n">06</span><h3>Quem fez o material? É confiável?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>O conteúdo segue o V Consenso Brasileiro sobre H. pylori (2026), com a fonte citada no próprio guia. É um material independente de apoio à decisão, produzido pela RRH - Consultoria, não um documento oficial, e não substitui o julgamento clínico nem o texto do consenso.</p></div></details>
-      <details class="faq-item"><summary class="faq-q"><span class="faq-n">07</span><h3>Está atualizado ou é o esquema antigo?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>É baseado no V Consenso Brasileiro, publicado em 2026, e a edição traz o ano no nome.</p></div></details>
-      <details class="faq-item"><summary class="faq-q"><span class="faq-n">08</span><h3>O guia recebe atualizações?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>Não há atualização contínua. Mudanças relevantes saem em nova edição, como novo produto.</p></div></details>
+        <div class="faq-a"><p>Sim. Os PDFs em A4 abrem no celular, no tablet e no computador. Também dá para imprimir.</p></div></details>
+      <details class="faq-item"><summary class="faq-q"><span class="faq-n">03</span><h3>Não tenho tempo de estudar. Como começo?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>O guia não é para estudar: é para consultar. Salve o PDF no celular e abra o Guia de início rápido, na primeira página.</p><p>No próximo laudo positivo, vá direto à etapa Tratar e use o bônus Receitas Prontas.</p></div></details>
+      <details class="faq-item"><summary class="faq-q"><span class="faq-n">04</span><h3>Quem pode comprar?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>Só profissionais de saúde. O material não serve para automedicação nem substitui uma consulta médica.</p></div></details>
+      <details class="faq-item"><summary class="faq-q"><span class="faq-n">05</span><h3>Tem de graça no Google. Por que pagar?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>A informação existe, mas está espalhada e longa. O guia junta tudo em 4 etapas, com receitas prontas e a realidade brasileira. Você paga pelo tempo que deixa de perder.</p></div></details>
+      <details class="faq-item"><summary class="faq-q"><span class="faq-n">06</span><h3>Já tenho app de conduta. Vale a pena?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>O app cobre centenas de temas. O guia é só H. pylori, do teste ao resgate, com o que muda no Brasil. Ele complementa o app por R$ 19,90, uma vez só.</p></div></details>
+      <details class="faq-item"><summary class="faq-q"><span class="faq-n">07</span><h3>Quem fez? É confiável?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>O conteúdo segue o V Consenso Brasileiro sobre H. pylori (2026), com a fonte citada no guia. É um material independente da RRH - Consultoria, não um documento oficial.</p></div></details>
+      <details class="faq-item"><summary class="faq-q"><span class="faq-n">08</span><h3>Está atualizado? Recebe atualizações?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>É baseado no consenso publicado em 2026. Não há atualização contínua: mudanças relevantes saem em nova edição, como novo produto.</p></div></details>
       <details class="faq-item"><summary class="faq-q"><span class="faq-n">09</span><h3>E quando o paciente não se encaixa no fluxograma?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>O bônus Mapa Pare e Encaminhe mostra quando pedir endoscopia e quando encaminhar ao gastroenterologista: sinais de alarme, idade, falhas repetidas e familiares de câncer gástrico.</p></div></details>
-      <details class="faq-item"><summary class="faq-q"><span class="faq-n">10</span><h3>Não tenho tempo de estudar mais um material.</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>O guia não é para estudar: é para consultar. O Guia de início rápido mostra em minutos onde fica cada resposta.</p></div></details>
-      <details class="faq-item"><summary class="faq-q"><span class="faq-n">11</span><h3>Quais são as formas de pagamento?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>Pix ou cartão em 1x, com pagamento único de R$ 19,90 pela Wiapy.</p></div></details>
-      <details class="faq-item"><summary class="faq-q"><span class="faq-n">12</span><h3>E se eu não gostar?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
-        <div class="faq-a"><p>Você tem 7 dias de garantia incondicional. Peça o reembolso integral pela plataforma nesse prazo.</p></div></details>
-    </div>
-
-    <div class="section-action">
-      <button type="button" class="btn js-goto-oferta">QUERO O GUIA DE BOLSO <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <div class="trust">
-        <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5"/></svg>Produto digital</span>
-        <span class="trust-item"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v5c0 4.5-3 8.2-7 10-4-1.8-7-5.5-7-10V6z"/><path d="M9 12l2.2 2.2L15.5 10"/></svg>7 dias de garantia</span>
-      </div>
+        <div class="faq-a"><p>O bônus Mapa Pare e Encaminhe mostra quando pedir endoscopia e quando encaminhar: sinais de alarme, idade, falhas repetidas e familiares de câncer gástrico.</p></div></details>
+      <details class="faq-item"><summary class="faq-q"><span class="faq-n">10</span><h3>Como pago? E se eu não gostar?</h3><span class="faq-sign" aria-hidden="true"></span></summary>
+        <div class="faq-a"><p>Pix ou cartão em 1x, R$ 19,90, pagamento único. Se não gostar, peça o reembolso integral pela plataforma de compra em até 7 dias.</p></div></details>
     </div>
   </div>
 </section>
@@ -751,6 +710,7 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
   <div class="container">
     <p class="footer-title">Guia de Bolso H. pylori 2026</p>
     <div class="footer-rule" aria-hidden="true"></div>
+    <p class="footer-legal">“Guia de Bolso H. pylori 2026” é obra protegida por direitos autorais. A reprodução, cópia ou distribuição não autorizada é crime (Lei 9.610/98 e Art. 184 do Código Penal).</p>
     <p class="footer-legal">Material de apoio à decisão clínica, de uso exclusivo de profissionais de saúde. Não substitui o julgamento médico, a bula nem o texto original do consenso.</p>
     <p class="footer-legal">Material independente. Baseado em: V Consenso Brasileiro sobre a infecção por Helicobacter pylori (NBEHPM/FBG). Arq Gastroenterol. 2026. DOI 10.1590/S0004-2803.24612026-043. Licença CC BY 4.0. Conteúdo adaptado e reorganizado, sem vínculo com as entidades autoras e sem endosso delas.</p>
     <p class="footer-legal">Não há garantia de resultado clínico. A conduta deve ser individualizada para cada paciente.</p>
@@ -759,19 +719,20 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
   </div>
 </footer>
 
-<!-- Lightbox do carrossel -->
+<!-- Lightbox (ampliar ao tocar) -->
 <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Imagem ampliada">
-  <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
-  <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
-  <img id="lightboxImg" alt="">
-  <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Próxima"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
+  <button type="button" class="lb-btn lb-close" id="lbClose" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
+  <button type="button" class="lb-btn lb-prev" id="lbPrev" aria-label="Anterior"><svg viewBox="0 0 24 24"><path d="M15 6l-6 6 6 6"/></svg></button>
+  <img id="lbImg" alt="">
+  <button type="button" class="lb-btn lb-next" id="lbNext" aria-label="Próxima"><svg viewBox="0 0 24 24"><path d="M9 6l6 6-6 6"/></svg></button>
 </div>
 
 <script>
 (function(){
-  /* ---- 1. Botões → bloco da oferta, rolagem suave, sem mudar a URL ---- */
-  var oferta = document.getElementById('oferta');
   var reduce = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* ---- 1. Botões → bloco 08 (oferta), rolagem suave, sem mudar a URL ---- */
+  var oferta = document.getElementById('oferta');
   document.querySelectorAll('.js-goto-oferta').forEach(function(b){
     b.addEventListener('click', function(e){
       e.preventDefault();
@@ -793,47 +754,69 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
   try { btn.href = checkoutUrl(); } catch(e){}
   btn.addEventListener('click', function(){ try { btn.href = checkoutUrl(); } catch(e){} });
 
-  /* ---- 3. Carrossel: arrastar (mouse e toque) + rolagem automática lenta ---- */
-  var vp = document.getElementById('marqueeViewport');
-  var track = document.getElementById('marqueeTrack');
-  var slides = Array.prototype.slice.call(track.querySelectorAll('.slide'));
-  var down = false, startX = 0, startScroll = 0, moved = 0, paused = false, visible = true, resumeT;
-  var pos = 0;
+  /* ---- 3. Lightbox (galeria do carrossel ou imagem única) ---- */
+  var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lbImg');
+  var gallery = [], cur = 0;
+  function show(i){
+    cur = (i + gallery.length) % gallery.length;
+    lbImg.src = gallery[cur].src; lbImg.alt = gallery[cur].alt || '';
+  }
+  function open(list, i){
+    gallery = list; lb.classList.toggle('is-single', list.length < 2);
+    show(i); lb.classList.add('is-open'); document.body.style.overflow = 'hidden';
+  }
+  function close(){ lb.classList.remove('is-open'); lbImg.removeAttribute('src'); document.body.style.overflow = ''; resumeLater(1500); }
+  document.getElementById('lbClose').addEventListener('click', close);
+  document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); show(cur - 1); });
+  document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); show(cur + 1); });
+  lb.addEventListener('click', function(e){ if(e.target === lb) close(); });
+  document.addEventListener('keydown', function(e){
+    if(!lb.classList.contains('is-open')) return;
+    if(e.key === 'Escape') close();
+    if(e.key === 'ArrowLeft' && gallery.length > 1) show(cur - 1);
+    if(e.key === 'ArrowRight' && gallery.length > 1) show(cur + 1);
+  });
+  var tx = 0;
+  lb.addEventListener('touchstart', function(e){ tx = e.touches[0].clientX; }, {passive:true});
+  lb.addEventListener('touchend', function(e){ var d = e.changedTouches[0].clientX - tx; if(gallery.length > 1 && Math.abs(d) > 50) show(cur + (d < 0 ? 1 : -1)); }, {passive:true});
 
+  document.querySelectorAll('.js-zoom').forEach(function(el){
+    el.addEventListener('click', function(){ open([{src: el.getAttribute('data-src'), alt: el.getAttribute('data-alt')}], 0); });
+  });
+
+  /* ---- 4. Carrossel: arrastar (mouse e toque) + rolagem automática lenta ---- */
+  var vp = document.getElementById('marqueeViewport');
+  var slides = Array.prototype.slice.call(document.querySelectorAll('#marqueeTrack .slide'));
+  var slideList = slides.map(function(s){ var im = s.querySelector('img'); return {src: s.getAttribute('data-src'), alt: im ? im.alt : ''}; });
+  var down = false, startX = 0, startScroll = 0, moved = 0, paused = false, visible = true, resumeT, pos = 0, dir = 1, last = 0;
   function pause(){ paused = true; clearTimeout(resumeT); }
   function resumeLater(ms){ clearTimeout(resumeT); resumeT = setTimeout(function(){ paused = false; pos = vp.scrollLeft; }, ms); }
 
   vp.addEventListener('pointerdown', function(e){
-    if(e.pointerType !== 'mouse') return;          /* no toque, a rolagem nativa cuida */
+    if(e.pointerType !== 'mouse') return;
     down = true; moved = 0; startX = e.clientX; startScroll = vp.scrollLeft;
     vp.classList.add('is-dragging'); pause();
   });
   window.addEventListener('pointermove', function(e){
     if(!down) return;
-    var dx = e.clientX - startX;
-    moved = Math.max(moved, Math.abs(dx));
+    var dx = e.clientX - startX; moved = Math.max(moved, Math.abs(dx));
     vp.scrollLeft = startScroll - dx;
   });
-  window.addEventListener('pointerup', function(){
-    if(!down) return;
-    down = false; vp.classList.remove('is-dragging'); resumeLater(2500);
-  });
+  window.addEventListener('pointerup', function(){ if(!down) return; down = false; vp.classList.remove('is-dragging'); resumeLater(2500); });
   vp.addEventListener('touchstart', function(){ moved = 0; pause(); }, {passive:true});
   vp.addEventListener('touchmove', function(){ moved = 10; }, {passive:true});
   vp.addEventListener('touchend', function(){ resumeLater(3500); }, {passive:true});
   vp.addEventListener('mouseenter', pause);
   vp.addEventListener('mouseleave', function(){ if(!down) resumeLater(800); });
   vp.addEventListener('wheel', function(){ pause(); resumeLater(2500); }, {passive:true});
-
   if('IntersectionObserver' in window){
     new IntersectionObserver(function(en){ visible = en[0].isIntersecting; }, {threshold:0}).observe(vp);
   }
-  var last = 0, dir = 1;
   function tick(t){
     var dt = last ? Math.min(t - last, 50) : 16; last = t;
-    if(!reduce && !paused && visible && !document.getElementById('lightbox').classList.contains('is-open')){
+    if(!reduce && !paused && visible && !lb.classList.contains('is-open')){
       var max = vp.scrollWidth - vp.clientWidth;
-      pos += dir * dt * 0.03;                       /* ~30 px/s */
+      pos += dir * dt * 0.03;
       if(pos >= max){ pos = max; dir = -1; }
       if(pos <= 0){ pos = 0; dir = 1; }
       vp.scrollLeft = pos;
@@ -841,32 +824,9 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
     requestAnimationFrame(tick);
   }
   requestAnimationFrame(tick);
-
-  /* ---- 4. Lightbox (ampliar ao tocar) ---- */
-  var lb = document.getElementById('lightbox'), lbImg = document.getElementById('lightboxImg'), cur = 0;
-  function show(i){
-    cur = (i + slides.length) % slides.length;
-    var s = slides[cur], im = s.querySelector('img');
-    lbImg.src = s.getAttribute('data-src'); lbImg.alt = im ? im.alt : '';
-  }
-  function open(i){ show(i); lb.classList.add('is-open'); document.body.style.overflow = 'hidden'; }
-  function close(){ lb.classList.remove('is-open'); lbImg.removeAttribute('src'); document.body.style.overflow = ''; resumeLater(1500); }
   slides.forEach(function(s, i){
-    s.addEventListener('click', function(){ if(moved > 6){ moved = 0; return; } pause(); open(i); });
+    s.addEventListener('click', function(){ if(moved > 6){ moved = 0; return; } pause(); open(slideList, i); });
   });
-  document.getElementById('lightboxClose').addEventListener('click', close);
-  document.getElementById('lbPrev').addEventListener('click', function(e){ e.stopPropagation(); show(cur - 1); });
-  document.getElementById('lbNext').addEventListener('click', function(e){ e.stopPropagation(); show(cur + 1); });
-  lb.addEventListener('click', function(e){ if(e.target === lb) close(); });
-  document.addEventListener('keydown', function(e){
-    if(!lb.classList.contains('is-open')) return;
-    if(e.key === 'Escape') close();
-    if(e.key === 'ArrowLeft') show(cur - 1);
-    if(e.key === 'ArrowRight') show(cur + 1);
-  });
-  var tx = 0;
-  lb.addEventListener('touchstart', function(e){ tx = e.touches[0].clientX; }, {passive:true});
-  lb.addEventListener('touchend', function(e){ var d = e.changedTouches[0].clientX - tx; if(Math.abs(d) > 50) show(cur + (d < 0 ? 1 : -1)); }, {passive:true});
 
   /* ---- 5. FAQ: abrir uma fecha as demais ---- */
   var faqs = document.querySelectorAll('.faq-item');
