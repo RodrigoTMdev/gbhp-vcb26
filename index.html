@@ -10,14 +10,22 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Guia de Bolso H. pylori 2026">
 <meta property="og:description" content="Decida a conduta do H. pylori em minutos, com um guia de bolso no celular.">
-<meta property="og:image" content="mockups/webp/principal.webp">
+<meta property="og:url" content="https://guia-hpylori.vercel.app/">
+<meta property="og:image" content="https://guia-hpylori.vercel.app/mockups/webp/principal.webp">
+<meta property="og:image:width" content="1500">
+<meta property="og:image:height" content="1500">
 
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,600;1,9..144,700&family=Source+Sans+3:wght@400;600;700&display=swap">
-<link rel="preload" as="image" href="mockups/webp/principal.webp" fetchpriority="high">
+<!-- Performance: imagem do topo e fontes do próprio site carregam primeiro; nenhum domínio externo bloqueia a página -->
+<link rel="preload" as="image" href="/_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=828&amp;q=75" imagesrcset="/_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=384&amp;q=75 384w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=828&amp;q=75 828w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=1080&amp;q=75 1080w" imagesizes="(min-width:980px) 440px, 370px" fetchpriority="high">
+<link rel="preload" as="font" type="font/woff2" href="/fonts/source-sans-3.woff2" crossorigin>
+<link rel="preload" as="font" type="font/woff2" href="/fonts/fraunces-normal.woff2" crossorigin>
+<link rel="dns-prefetch" href="https://connect.facebook.net">
 
 <style>
+/* Fontes hospedadas no próprio site (fontes variáveis, subconjunto latino) */
+@font-face{font-family:'Fraunces';font-style:normal;font-weight:600 700;font-display:swap;src:url(/fonts/fraunces-normal.woff2) format('woff2')}
+@font-face{font-family:'Fraunces';font-style:italic;font-weight:700;font-display:swap;src:url(/fonts/fraunces-italic.woff2) format('woff2')}
+@font-face{font-family:'Source Sans 3';font-style:normal;font-weight:400 700;font-display:swap;src:url(/fonts/source-sans-3.woff2) format('woff2')}
 :root{
   /* Paleta Vinho Clínico */
   --creme:#FBF7F3; --texto:#2A1F1D; --vinho:#8C2F39; --mostarda:#D9A441; --apoio:#E8DCD2;
@@ -295,15 +303,17 @@ button{font:inherit}
 </style>
 
 <!-- Meta Pixel Code — GBHP-VCB26 — ID 1881156006216511 -->
+<!-- Carregamento adiado: o PageView entra na fila na hora e é enviado assim que o pixel carrega
+     (na primeira interação ou 1,5 s depois que a página termina de carregar), sem disputar banda com o conteúdo. -->
 <script>
-!function(f,b,e,v,n,t,s)
-{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+!function(f,b){if(f.fbq)return;var n=f.fbq=function(){n.callMethod?
 n.callMethod.apply(n,arguments):n.queue.push(arguments)};
-if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
-n.queue=[];t=b.createElement(e);t.async=!0;
-t.src=v;s=b.getElementsByTagName(e)[0];
-s.parentNode.insertBefore(t,s)}(window, document,'script',
-'https://connect.facebook.net/en_US/fbevents.js');
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];
+var done=0;function load(){if(done)return;done=1;var t=b.createElement('script');
+t.async=!0;t.src='https://connect.facebook.net/en_US/fbevents.js';b.head.appendChild(t)}
+['pointerdown','keydown','touchstart','scroll'].forEach(function(e){f.addEventListener(e,load,{once:!0,passive:!0})});
+if(b.readyState==='complete')setTimeout(load,1500);else f.addEventListener('load',function(){setTimeout(load,1500)})
+}(window,document);
 fbq('init', '1881156006216511');
 fbq('track', 'PageView');
 </script>
@@ -330,7 +340,7 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
         <p class="hero-sub"><b>Guia de Bolso H. pylori 2026:</b> a conduta ambulatorial do V Consenso Brasileiro em fluxos e tabelas, para médicos.</p>
 
         <div class="mockup hero-mockup">
-          <img src="mockups/webp/principal.webp" alt="Guia de Bolso H. pylori 2026 no computador, no celular e impresso em A4" width="1500" height="1500" fetchpriority="high" decoding="async">
+          <img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=828&amp;q=75" srcset="/_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=384&amp;q=75 384w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=828&amp;q=75 828w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=1080&amp;q=75 1080w" sizes="(min-width:980px) 440px, 370px" alt="Guia de Bolso H. pylori 2026 no computador, no celular e impresso em A4" width="1500" height="1500" fetchpriority="high">
         </div>
 
         <div class="action on-dark">
@@ -342,7 +352,7 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
         </div>
       </div>
       <div class="mockup hero-mockup-desk" aria-hidden="true">
-        <img src="mockups/webp/principal.webp" alt="" width="1500" height="1500" decoding="async">
+        <img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=828&amp;q=75" srcset="/_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=384&amp;q=75 384w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=828&amp;q=75 828w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=1080&amp;q=75 1080w" sizes="(min-width:980px) 440px, 370px" alt="" width="1500" height="1500">
       </div>
     </div>
   </div>
@@ -361,16 +371,16 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
   <div class="marquee">
     <div class="marquee-viewport" id="marqueeViewport">
       <div class="marquee-track" id="marqueeTrack">
-        <button type="button" class="slide" data-src="carrossel/webp/01.webp"><img src="carrossel/webp/01.webp" alt="Capa do Guia de Bolso H. pylori 2026 impressa em A4, com as etapas Testar, Tratar, Confirmar e Resgatar" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">01/10</span></button>
-        <button type="button" class="slide" data-src="carrossel/webp/02.webp"><img src="carrossel/webp/02.webp" alt="Página O caminho do paciente em quatro etapas, no celular" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">02/10</span></button>
-        <button type="button" class="slide" data-src="carrossel/webp/03.webp"><img src="carrossel/webp/03.webp" alt="Página Qual exame pedir e como preparar, no tablet" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">03/10</span></button>
-        <button type="button" class="slide" data-src="carrossel/webp/04.webp"><img src="carrossel/webp/04.webp" alt="Fluxograma da escolha do esquema de primeira linha, no notebook" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">04/10</span></button>
-        <button type="button" class="slide" data-src="carrossel/webp/05.webp"><img src="carrossel/webp/05.webp" alt="Tabela da primeira linha com bismuto, no computador" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">05/10</span></button>
-        <button type="button" class="slide" data-src="carrossel/webp/06.webp"><img src="carrossel/webp/06.webp" alt="Prescrição-modelo da quádrupla com bismuto, no celular" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">06/10</span></button>
-        <button type="button" class="slide" data-src="carrossel/webp/07.webp"><img src="carrossel/webp/07.webp" alt="Página Controle de cura: quando e como testar, no tablet" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">07/10</span></button>
-        <button type="button" class="slide" data-src="carrossel/webp/08.webp"><img src="carrossel/webp/08.webp" alt="Página Pare e encaminhe impressa em A4" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">08/10</span></button>
-        <button type="button" class="slide" data-src="carrossel/webp/09.webp"><img src="carrossel/webp/09.webp" alt="Capas dos quatro bônus: Receitas Prontas, Exames por Momento, Checklist Preparo Certo e Mapa Pare e Encaminhe" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">09/10</span></button>
-        <button type="button" class="slide" data-src="carrossel/webp/10.webp"><img src="carrossel/webp/10.webp" alt="Visão geral do kit: o guia no computador, no celular e impresso, com os 4 bônus" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">10/10</span></button>
+        <button type="button" class="slide" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F01.webp&amp;w=1080&amp;q=80"><img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F01.webp&amp;w=640&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F01.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F01.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F01.webp&amp;w=828&amp;q=80 828w" sizes="(max-width:472px) 72vw, 340px" alt="Capa do Guia de Bolso H. pylori 2026 impressa em A4, com as etapas Testar, Tratar, Confirmar e Resgatar" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">01/10</span></button>
+        <button type="button" class="slide" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F02.webp&amp;w=1080&amp;q=80"><img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F02.webp&amp;w=640&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F02.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F02.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F02.webp&amp;w=828&amp;q=80 828w" sizes="(max-width:472px) 72vw, 340px" alt="Página O caminho do paciente em quatro etapas, no celular" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">02/10</span></button>
+        <button type="button" class="slide" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=1080&amp;q=80"><img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=640&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=828&amp;q=80 828w" sizes="(max-width:472px) 72vw, 340px" alt="Página Qual exame pedir e como preparar, no tablet" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">03/10</span></button>
+        <button type="button" class="slide" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F04.webp&amp;w=1080&amp;q=80"><img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F04.webp&amp;w=640&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F04.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F04.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F04.webp&amp;w=828&amp;q=80 828w" sizes="(max-width:472px) 72vw, 340px" alt="Fluxograma da escolha do esquema de primeira linha, no notebook" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">04/10</span></button>
+        <button type="button" class="slide" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F05.webp&amp;w=1080&amp;q=80"><img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F05.webp&amp;w=640&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F05.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F05.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F05.webp&amp;w=828&amp;q=80 828w" sizes="(max-width:472px) 72vw, 340px" alt="Tabela da primeira linha com bismuto, no computador" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">05/10</span></button>
+        <button type="button" class="slide" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F06.webp&amp;w=1080&amp;q=80"><img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F06.webp&amp;w=640&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F06.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F06.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F06.webp&amp;w=828&amp;q=80 828w" sizes="(max-width:472px) 72vw, 340px" alt="Prescrição-modelo da quádrupla com bismuto, no celular" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">06/10</span></button>
+        <button type="button" class="slide" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F07.webp&amp;w=1080&amp;q=80"><img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F07.webp&amp;w=640&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F07.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F07.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F07.webp&amp;w=828&amp;q=80 828w" sizes="(max-width:472px) 72vw, 340px" alt="Página Controle de cura: quando e como testar, no tablet" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">07/10</span></button>
+        <button type="button" class="slide" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F08.webp&amp;w=1080&amp;q=80"><img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F08.webp&amp;w=640&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F08.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F08.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F08.webp&amp;w=828&amp;q=80 828w" sizes="(max-width:472px) 72vw, 340px" alt="Página Pare e encaminhe impressa em A4" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">08/10</span></button>
+        <button type="button" class="slide" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F09.webp&amp;w=1080&amp;q=80"><img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F09.webp&amp;w=640&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F09.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F09.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F09.webp&amp;w=828&amp;q=80 828w" sizes="(max-width:472px) 72vw, 340px" alt="Capas dos quatro bônus: Receitas Prontas, Exames por Momento, Checklist Preparo Certo e Mapa Pare e Encaminhe" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">09/10</span></button>
+        <button type="button" class="slide" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F10.webp&amp;w=1080&amp;q=80"><img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F10.webp&amp;w=640&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F10.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F10.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F10.webp&amp;w=828&amp;q=80 828w" sizes="(max-width:472px) 72vw, 340px" alt="Visão geral do kit: o guia no computador, no celular e impresso, com os 4 bônus" width="1080" height="1350" loading="lazy" decoding="async"><span class="slide-tag">10/10</span></button>
       </div>
     </div>
     <p class="hint"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 7l-5 5 5 5M16 7l5 5-5 5"/></svg>Arraste para o lado · toque para ampliar</p>
@@ -397,8 +407,8 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
     </div>
 
     <div class="example">
-      <button type="button" class="example-btn js-zoom" data-src="carrossel/webp/03.webp" data-alt="Exemplo: página Qual exame pedir e como preparar, da etapa Testar">
-        <img src="carrossel/webp/03.webp" alt="Exemplo: página Qual exame pedir e como preparar, da etapa Testar" width="1080" height="1350" loading="lazy" decoding="async">
+      <button type="button" class="example-btn js-zoom" data-src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=1080&amp;q=80" data-alt="Exemplo: página Qual exame pedir e como preparar, da etapa Testar">
+        <img src="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=828&amp;q=80" srcset="/_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=384&amp;q=80 384w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=640&amp;q=80 640w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=828&amp;q=80 828w, /_vercel/image?url=%2Fcarrossel%2Fwebp%2F03.webp&amp;w=1080&amp;q=80 1080w" sizes="(max-width:604px) calc(100vw - 44px), 560px" alt="Exemplo: página Qual exame pedir e como preparar, da etapa Testar" width="1080" height="1350" loading="lazy" decoding="async">
         <span class="zoom"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4M11 8v6M8 11h6"/></svg>Ampliar</span>
       </button>
       <p class="example-cap">Exemplo: etapa Testar · toque para ampliar</p>
@@ -497,7 +507,7 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
     <div class="recv">
       <div class="recv-top">
         <div class="mockup recv-mockup">
-          <img src="mockups/webp/principal.webp" alt="Guia de Bolso H. pylori 2026 no computador, no celular e impresso" width="1500" height="1500" decoding="async">
+          <img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=640&amp;q=75" srcset="/_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=384&amp;q=75 384w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=828&amp;q=75 828w" sizes="320px" loading="lazy" alt="Guia de Bolso H. pylori 2026 no computador, no celular e impresso" width="1500" height="1500" decoding="async">
         </div>
         <div>
           <h3 class="recv-name">Guia de Bolso H.&nbsp;pylori 2026</h3>
@@ -537,7 +547,7 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
 
     <div class="bx-grid">
       <article class="bx-card">
-        <div class="bx-media"><span class="bx-num">Bônus 01</span><img src="mockups/webp/bonus1.webp" alt="Bônus Receitas Prontas H. pylori no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
+        <div class="bx-media"><span class="bx-num">Bônus 01</span><img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus1.webp&amp;w=828&amp;q=75" srcset="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus1.webp&amp;w=384&amp;q=75 384w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus1.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus1.webp&amp;w=828&amp;q=75 828w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus1.webp&amp;w=1080&amp;q=75 1080w" sizes="(min-width:760px) 488px, 460px" loading="lazy" alt="Bônus Receitas Prontas H. pylori no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
         <div class="bx-body">
           <h3>Receitas Prontas H.&nbsp;pylori</h3>
           <p>Saia da etapa Tratar com a receita já montada.</p>
@@ -550,7 +560,7 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
         </div>
       </article>
       <article class="bx-card">
-        <div class="bx-media"><span class="bx-num">Bônus 02</span><img src="mockups/webp/bonus2.webp" alt="Bônus Exames por Momento no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
+        <div class="bx-media"><span class="bx-num">Bônus 02</span><img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus2.webp&amp;w=828&amp;q=75" srcset="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus2.webp&amp;w=384&amp;q=75 384w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus2.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus2.webp&amp;w=828&amp;q=75 828w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus2.webp&amp;w=1080&amp;q=75 1080w" sizes="(min-width:760px) 488px, 460px" loading="lazy" alt="Bônus Exames por Momento no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
         <div class="bx-body">
           <h3>Exames por Momento</h3>
           <p>Peça o exame certo em cada fase, com o texto pronto.</p>
@@ -563,7 +573,7 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
         </div>
       </article>
       <article class="bx-card">
-        <div class="bx-media"><span class="bx-num">Bônus 03</span><img src="mockups/webp/bonus3.webp" alt="Bônus Checklist Preparo Certo no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
+        <div class="bx-media"><span class="bx-num">Bônus 03</span><img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus3.webp&amp;w=828&amp;q=75" srcset="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus3.webp&amp;w=384&amp;q=75 384w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus3.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus3.webp&amp;w=828&amp;q=75 828w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus3.webp&amp;w=1080&amp;q=75 1080w" sizes="(min-width:760px) 488px, 460px" loading="lazy" alt="Bônus Checklist Preparo Certo no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
         <div class="bx-body">
           <h3>Checklist Preparo Certo</h3>
           <p>Evite o falso-negativo no teste de controle.</p>
@@ -576,7 +586,7 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
         </div>
       </article>
       <article class="bx-card">
-        <div class="bx-media"><span class="bx-num">Bônus 04</span><img src="mockups/webp/bonus4.webp" alt="Bônus Mapa Pare e Encaminhe no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
+        <div class="bx-media"><span class="bx-num">Bônus 04</span><img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus4.webp&amp;w=828&amp;q=75" srcset="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus4.webp&amp;w=384&amp;q=75 384w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus4.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus4.webp&amp;w=828&amp;q=75 828w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus4.webp&amp;w=1080&amp;q=75 1080w" sizes="(min-width:760px) 488px, 460px" loading="lazy" alt="Bônus Mapa Pare e Encaminhe no computador, no celular e impresso" width="1500" height="1500" decoding="async"></div>
         <div class="bx-body">
           <h3>Mapa Pare e Encaminhe</h3>
           <p>Saiba quando o caso sai do fluxograma.</p>
@@ -616,7 +626,7 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
         <span class="offer-badge"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2L4 14h7l-1 8 9-12h-7z"/></svg>Acesso completo</span>
         <h3 class="offer-product">Guia de Bolso H.&nbsp;pylori 2026 + 4 bônus</h3>
         <div class="mockup offer-mockup">
-          <img src="mockups/webp/principal.webp" alt="Guia de Bolso H. pylori 2026" width="1500" height="1500" decoding="async">
+          <img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=640&amp;q=75" srcset="/_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=384&amp;q=75 384w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=640&amp;q=75 640w, /_vercel/image?url=%2Fmockups%2Fwebp%2Fprincipal.webp&amp;w=828&amp;q=75 828w" sizes="340px" loading="lazy" alt="Guia de Bolso H. pylori 2026" width="1500" height="1500" decoding="async">
         </div>
       </div>
 
@@ -632,10 +642,10 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
         </ul>
         <div class="offer-group">+ 4 bônus inclusos</div>
         <ul class="offer-bonus">
-          <li><img src="mockups/webp/bonus1.webp" alt="" width="56" height="56" decoding="async"><span><small>Bônus 01</small>Receitas Prontas H. pylori</span><em>Incluso</em></li>
-          <li><img src="mockups/webp/bonus2.webp" alt="" width="56" height="56" decoding="async"><span><small>Bônus 02</small>Exames por Momento</span><em>Incluso</em></li>
-          <li><img src="mockups/webp/bonus3.webp" alt="" width="56" height="56" decoding="async"><span><small>Bônus 03</small>Checklist Preparo Certo</span><em>Incluso</em></li>
-          <li><img src="mockups/webp/bonus4.webp" alt="" width="56" height="56" decoding="async"><span><small>Bônus 04</small>Mapa Pare e Encaminhe</span><em>Incluso</em></li>
+          <li><img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus1.webp&amp;w=128&amp;q=75" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>Bônus 01</small>Receitas Prontas H. pylori</span><em>Incluso</em></li>
+          <li><img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus2.webp&amp;w=128&amp;q=75" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>Bônus 02</small>Exames por Momento</span><em>Incluso</em></li>
+          <li><img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus3.webp&amp;w=128&amp;q=75" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>Bônus 03</small>Checklist Preparo Certo</span><em>Incluso</em></li>
+          <li><img src="/_vercel/image?url=%2Fmockups%2Fwebp%2Fbonus4.webp&amp;w=128&amp;q=75" alt="" width="56" height="56" loading="lazy" decoding="async"><span><small>Bônus 04</small>Mapa Pare e Encaminhe</span><em>Incluso</em></li>
         </ul>
       </div>
 
@@ -790,7 +800,9 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
   var slideList = slides.map(function(s){ var im = s.querySelector('img'); return {src: s.getAttribute('data-src'), alt: im ? im.alt : ''}; });
   var down = false, startX = 0, startScroll = 0, moved = 0, paused = false, visible = true, resumeT, pos = 0, dir = 1, last = 0;
   function pause(){ paused = true; clearTimeout(resumeT); }
-  function resumeLater(ms){ clearTimeout(resumeT); resumeT = setTimeout(function(){ paused = false; pos = vp.scrollLeft; }, ms); }
+  var raf = 0;
+  function run(){ if(!raf && !reduce) raf = requestAnimationFrame(tick); }
+  function resumeLater(ms){ clearTimeout(resumeT); resumeT = setTimeout(function(){ paused = false; pos = vp.scrollLeft; run(); }, ms); }
 
   vp.addEventListener('pointerdown', function(e){
     if(e.pointerType !== 'mouse') return;
@@ -810,9 +822,10 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
   vp.addEventListener('mouseleave', function(){ if(!down) resumeLater(800); });
   vp.addEventListener('wheel', function(){ pause(); resumeLater(2500); }, {passive:true});
   if('IntersectionObserver' in window){
-    new IntersectionObserver(function(en){ visible = en[0].isIntersecting; }, {threshold:0}).observe(vp);
+    new IntersectionObserver(function(en){ visible = en[0].isIntersecting; if(visible) run(); }, {threshold:0}).observe(vp);
   }
   function tick(t){
+    raf = 0;
     var dt = last ? Math.min(t - last, 50) : 16; last = t;
     if(!reduce && !paused && visible && !lb.classList.contains('is-open')){
       var max = vp.scrollWidth - vp.clientWidth;
@@ -820,10 +833,10 @@ src="https://www.facebook.com/tr?id=1881156006216511&ev=PageView&noscript=1"
       if(pos >= max){ pos = max; dir = -1; }
       if(pos <= 0){ pos = 0; dir = 1; }
       vp.scrollLeft = pos;
-    } else { pos = vp.scrollLeft; }
-    requestAnimationFrame(tick);
+      run();
+    } else { pos = vp.scrollLeft; last = 0; }
   }
-  requestAnimationFrame(tick);
+  run();
   slides.forEach(function(s, i){
     s.addEventListener('click', function(){ if(moved > 6){ moved = 0; return; } pause(); open(slideList, i); });
   });
